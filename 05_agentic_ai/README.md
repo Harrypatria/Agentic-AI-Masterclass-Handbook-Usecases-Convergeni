@@ -17,13 +17,13 @@ jupyter notebook
 
 | Chapter | Topic | Colab |
 |---------|-------|-------|
-| 01 | Foundations of AI & the Agentic Paradigm | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_01/01_tracing_the_perceive.ipynb) |
-| 03 | RAG Ingestion Pipeline & 15-Line RAG Agent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_03/01_the_six_stage_ingestion_pipeline.ipynb) |
-| 05 | Natural Language to SQL Tool | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_05/01_a_natural_language_to_sql_tool.ipynb) |
-| 06 | Multi-Tool Investment Analyst Agent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_06/01_a_multi_tool_investment_analyst.ipynb) |
-| 08 | Three-Specialist Supervisor Team | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_08/01_a_three_specialist_supervisor_team.ipynb) |
-| 10 | AI Health Copilot | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_10/01_the_ai_health_copilot.ipynb) |
-| 11 | QLoRA Fine-Tuning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_11/02_qlora_fine_tuning.ipynb) |
+| 01 | Foundations of AI & the Agentic Paradigm | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_01/01_tracing_the_perceive.ipynb) |
+| 03 | RAG Ingestion Pipeline & 15-Line RAG Agent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_03/01_the_six_stage_ingestion_pipeline.ipynb) |
+| 05 | Natural Language to SQL Tool | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_05/01_a_natural_language_to_sql_tool.ipynb) |
+| 06 | Multi-Tool Investment Analyst Agent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_06/01_a_multi_tool_investment_analyst.ipynb) |
+| 08 | Three-Specialist Supervisor Team | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_08/01_a_three_specialist_supervisor_team.ipynb) |
+| 10 | AI Health Copilot | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_10/01_the_ai_health_copilot.ipynb) |
+| 11 | QLoRA Fine-Tuning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/05_agentic_ai/chapter_11/02_qlora_fine_tuning.ipynb) |
 
 ## Use Cases
 

@@ -13,8 +13,8 @@ jupyter notebook
 
 | # | Notebook | Level | Colab |
 |---|----------|-------|-------|
-| 01 | [Descriptive & Distribution Analysis](01_descriptive_and_distribution_analysis.ipynb) | Beginner | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/01_descriptive_and_distribution_analysis.ipynb) |
-| 02 | [Hypothesis Testing & A/B Experiments](02_hypothesis_testing_and_ab_experiments.ipynb) | Intermediate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) |
+| 01 | [Descriptive & Distribution Analysis](01_descriptive_and_distribution_analysis.ipynb) | Beginner | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/02_statistics/01_descriptive_and_distribution_analysis.ipynb) |
+| 02 | [Hypothesis Testing & A/B Experiments](02_hypothesis_testing_and_ab_experiments.ipynb) | Intermediate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) |
 
 <details>
 <summary>📖 TL;DR — Click to expand detailed descriptions</summary>

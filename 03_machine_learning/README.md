@@ -13,8 +13,8 @@ jupyter notebook
 
 | # | Notebook | Level | Colab |
 |---|----------|-------|-------|
-| 01 | [SQL Feature Engineering & Tabular ML](01_sql_feature_engineering_and_tabular_ml.ipynb) | Beginner | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) |
-| 02 | [Model Evaluation & Prediction Logging](02_model_evaluation_and_prediction_logging.ipynb) | Intermediate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) |
+| 01 | [SQL Feature Engineering & Tabular ML](01_sql_feature_engineering_and_tabular_ml.ipynb) | Beginner | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) |
+| 02 | [Model Evaluation & Prediction Logging](02_model_evaluation_and_prediction_logging.ipynb) | Intermediate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) |
 
 <details>
 <summary>📖 TL;DR — Click to expand detailed descriptions</summary>
