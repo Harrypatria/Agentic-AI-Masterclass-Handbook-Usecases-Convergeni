@@ -89,6 +89,9 @@ graph LR
 |---|----------|-------|-------------|-------|
 | 01 | [Resource Allocation & Linear Programming](04_optimisation/01_resource_allocation_linear_programming.ipynb) | Beginner | LP formulation, OR-Tools GLOP, shadow prices | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/01_resource_allocation_linear_programming.ipynb) |
 | 02 | [Healthcare & Supply Chain Routing (VRP)](04_optimisation/02_healthcare_supply_routing_vrp.ipynb) | Intermediate | CVRP, time windows, route optimization, OR-Tools | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/02_healthcare_supply_routing_vrp.ipynb) |
+| 03 | [Production Planning with PuLP](04_optimisation/03_production_planning_with_pulp.ipynb) | Beginner | Product-mix LP, multi-period planning, PuLP solver | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/03_production_planning_with_pulp.ipynb) |
+| 04 | [Supply Chain Network Optimization](04_optimisation/04_supply_chain_network_optimization.ipynb) | Intermediate | Transportation, facility location, network flow, PuLP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/04_supply_chain_network_optimization.ipynb) |
+| 05 | [Portfolio Optimization & Employee Scheduling](04_optimisation/05_portfolio_and_scheduling_optimization.ipynb) | Intermediate | Markowitz, efficient frontier, MILP scheduling, PuLP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/05_portfolio_and_scheduling_optimization.ipynb) |
 
 #### 🧠 Pillar 5 — Agentic AI
 
@@ -211,6 +214,9 @@ graph LR
 |---|----------|---------|-------------|
 | 01 | [Alokasi Sumber Daya & Pemrograman Linear](04_optimisation/01_resource_allocation_linear_programming.ipynb) | Pemula | Formulasi LP, OR-Tools GLOP, harga bayangan |
 | 02 | [Rute Kesehatan & Rantai Pasok (VRP)](04_optimisation/02_healthcare_supply_routing_vrp.ipynb) | Menengah | CVRP, jendela waktu, optimisasi rute |
+| 03 | [Perencanaan Produksi dengan PuLP](04_optimisation/03_production_planning_with_pulp.ipynb) | Pemula | LP campuran produk, perencanaan multi-periode, PuLP |
+| 04 | [Optimisasi Jaringan Rantai Pasok](04_optimisation/04_supply_chain_network_optimization.ipynb) | Menengah | Transportasi, lokasi fasilitas, aliran jaringan |
+| 05 | [Optimisasi Portofolio & Penjadwalan Karyawan](04_optimisation/05_portfolio_and_scheduling_optimization.ipynb) | Menengah | Markowitz, frontier efisien, penjadwalan MILP |
 
 #### 🧠 Pilar 5 — AI Agentik
 
