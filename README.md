@@ -57,7 +57,10 @@ graph LR
 
 ### 📚 Complete Curriculum
 
-#### 🏗️ Pillar 1 — Data Engineering with SQLite
+#### 🏗️ Pillar 1 — Data Engineering with SQLite (7 notebooks)
+
+<details>
+<summary>📖 Click to expand — Normalization, SQL, Analytics, Visualization</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|-------------|-------|
@@ -69,21 +72,36 @@ graph LR
 | 06 | [Geographic Data Visualization](01_data_engineering/06_geographic_data_visualization.ipynb) | Intermediate | Haversine distance, spatial queries, Folium maps | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/06_geographic_data_visualization.ipynb) |
 | 07 | [Interactive Dashboard with Plotly](01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) | Intermediate | Plotly subplots, KPI cards, executive dashboards | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) |
 
-#### 📐 Pillar 2 — Statistics
+</details>
+
+#### 📐 Pillar 2 — Statistics (2 notebooks)
+
+<details>
+<summary>📖 Click to expand — Distributions, Hypothesis Testing, A/B Experiments</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|-------------|-------|
 | 01 | [Descriptive Statistics & Distribution Analysis](02_statistics/01_descriptive_and_distribution_analysis.ipynb) | Beginner | Mean, IQR, skewness, KDE, normality tests, CLT | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/01_descriptive_and_distribution_analysis.ipynb) |
 | 02 | [Hypothesis Testing & A/B Experiments](02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) | Intermediate | Welch's t-test, Chi-Square, Cohen's d, power analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) |
 
-#### 🤖 Pillar 3 — Machine Learning
+</details>
+
+#### 🤖 Pillar 3 — Machine Learning (2 notebooks)
+
+<details>
+<summary>📖 Click to expand — Feature Engineering, Models, Evaluation, Logging</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|-------------|-------|
 | 01 | [SQL Feature Engineering & Tabular ML](03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) | Intermediate | Window features, train/test split, RF, GBM, RMSE | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) |
 | 02 | [Model Evaluation & Prediction Logging](03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) | Intermediate | ROC-AUC, cross-validation, GridSearchCV, SQLite logging | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) |
 
-#### ⚡ Pillar 4 — Optimisation
+</details>
+
+#### ⚡ Pillar 4 — Optimisation (5 notebooks)
+
+<details>
+<summary>📖 Click to expand — LP, VRP, Production Planning, Portfolio, Scheduling</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|-------------|-------|
@@ -93,7 +111,12 @@ graph LR
 | 04 | [Supply Chain Network Optimization](04_optimisation/04_supply_chain_network_optimization.ipynb) | Intermediate | Transportation, facility location, network flow, PuLP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/04_supply_chain_network_optimization.ipynb) |
 | 05 | [Portfolio Optimization & Advanced Techniques](04_optimisation/05_portfolio_optimization_and_advanced_techniques.ipynb) | Intermediate | Markowitz, efficient frontier, CVXPY, infeasibility diagnosis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/05_portfolio_optimization_and_advanced_techniques.ipynb) |
 
-#### 🧠 Pillar 5 — Agentic AI
+</details>
+
+#### 🧠 Pillar 5 — Agentic AI (32 notebooks)
+
+<details>
+<summary>📖 Click to expand — Core Handbook (18 chapters)</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|-------------|-------|
@@ -116,7 +139,10 @@ graph LR
 | 17 | [SQL RAG Agent (Bahasa Indonesia)](05_agentic_ai/additional_chapter/sql_rag_patria.ipynb) | Intermediate | SQL + RAG, bilingual demo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/additional_chapter/sql_rag_patria.ipynb) |
 | 18 | [SQL RAG Agent (English)](05_agentic_ai/additional_chapter/sql_rag_patria_en.ipynb) | Intermediate | SQL + RAG, English version | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/additional_chapter/sql_rag_patria_en.ipynb) |
 
-**Use Cases — Early Detection & Equipment Performance**
+</details>
+
+<details>
+<summary>📖 Click to expand — Use Cases: Early Detection & Equipment Performance (8 notebooks)</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|--------------|-------|
@@ -129,7 +155,10 @@ graph LR
 | 25 | [Adaptive Umin by Regime](05_agentic_ai/usecase_early_detection/P3_Adaptive_Umin_by_Regime.ipynb) | Advanced | Regime detection, adaptive thresholds | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_early_detection/P3_Adaptive_Umin_by_Regime.ipynb) |
 | 26 | [Upset Classifier](05_agentic_ai/usecase_early_detection/P4_Upset_Classifier.ipynb) | Intermediate | Classification, process upsets | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_early_detection/P4_Upset_Classifier.ipynb) |
 
-**Use Cases — RAG Workshop & AutoML Pipelines**
+</details>
+
+<details>
+<summary>📖 Click to expand — Use Cases: RAG Workshop & AutoML Pipelines (3 notebooks)</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|--------------|-------|
@@ -137,13 +166,18 @@ graph LR
 | 28 | [SDK U-Value AutoML Pipeline](05_agentic_ai/usecase_rag_workshop/SDK_UValue_AutoML_Pipeline.ipynb) | Intermediate | AutoML, feature engineering, model selection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_rag_workshop/SDK_UValue_AutoML_Pipeline.ipynb) |
 | 29 | [UCC1 Distributor Plate AutoML Pipeline](05_agentic_ai/usecase_rag_workshop/UCC1_DP_AutoML_Pipeline.ipynb) | Intermediate | AutoML, industrial use case | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_rag_workshop/UCC1_DP_AutoML_Pipeline.ipynb) |
 
-**Use Cases — Health AI Prediction Systems**
+</details>
+
+<details>
+<summary>📖 Click to expand — Use Cases: Health AI Prediction Systems (3 notebooks)</summary>
 
 | # | Notebook | Level | Key Concepts | Colab |
 |---|----------|-------|--------------|-------|
 | 30 | [Diabetes Prediction System](05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20diabetes.ipynb) | Beginner | SVM, classification, health data | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20diabetes.ipynb) |
 | 31 | [Heart Disease Prediction System](05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20heart.ipynb) | Beginner | Logistic regression, feature analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20heart.ipynb) |
 | 32 | [Parkinson's Disease Prediction System](05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20Parkinsons.ipynb) | Beginner | SVM, voice features, Parkinson's detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/usecase_health_prediction/Multiple%20disease%20prediction%20system%20-%20Parkinsons.ipynb) |
+
+</details>
 
 ---
 
@@ -211,7 +245,10 @@ graph LR
 
 ### 📚 Kurikulum Lengkap
 
-#### 🏗️ Pilar 1 — Rekayasa Data dengan SQLite
+#### 🏗️ Pilar 1 — Rekayasa Data dengan SQLite (7 notebook)
+
+<details>
+<summary>📖 Klik untuk membuka — Normalisasi, SQL, Analitik, Visualisasi</summary>
 
 | # | Notebook | Tingkat | Konsep Utama |
 |---|----------|---------|-------------|
@@ -223,21 +260,36 @@ graph LR
 | 06 | [Visualisasi Data Geografis](01_data_engineering/06_geographic_data_visualization.ipynb) | Menengah | Jarak Haversine, kueri spasial, peta Folium |
 | 07 | [Dasbor Interaktif dengan Plotly](01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) | Menengah | Subplot Plotly, kartu KPI, dasbor eksekutif |
 
-#### 📐 Pilar 2 — Statistik
+</details>
+
+#### 📐 Pilar 2 — Statistik (2 notebook)
+
+<details>
+<summary>📖 Klik untuk membuka — Distribusi, Pengujian Hipotesis, Eksperimen A/B</summary>
 
 | # | Notebook | Tingkat | Konsep Utama |
 |---|----------|---------|-------------|
 | 01 | [Statistik Deskriptif & Analisis Distribusi](02_statistics/01_descriptive_and_distribution_analysis.ipynb) | Pemula | Mean, IQR, skewness, KDE, uji normalitas |
 | 02 | [Pengujian Hipotesis & Eksperimen A/B](02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) | Menengah | Uji-t Welch, Chi-Square, Cohen's d, analisis power |
 
-#### 🤖 Pilar 3 — Machine Learning
+</details>
+
+#### 🤖 Pilar 3 — Machine Learning (2 notebook)
+
+<details>
+<summary>📖 Klik untuk membuka — Rekayasa Fitur, Model, Evaluasi, Logging</summary>
 
 | # | Notebook | Tingkat | Konsep Utama |
 |---|----------|---------|-------------|
 | 01 | [Rekayasa Fitur SQL & ML Tabular](03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) | Menengah | Fitur window, train/test split, RF, GBM |
 | 02 | [Evaluasi Model & Logging Prediksi](03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) | Menengah | ROC-AUC, validasi silang, GridSearchCV |
 
-#### ⚡ Pilar 4 — Optimisasi
+</details>
+
+#### ⚡ Pilar 4 — Optimisasi (5 notebook)
+
+<details>
+<summary>📖 Klik untuk membuka — LP, VRP, Perencanaan Produksi, Portofolio</summary>
 
 | # | Notebook | Tingkat | Konsep Utama |
 |---|----------|---------|-------------|
@@ -247,9 +299,11 @@ graph LR
 | 04 | [Optimisasi Jaringan Rantai Pasok](04_optimisation/04_supply_chain_network_optimization.ipynb) | Menengah | Transportasi, lokasi fasilitas, aliran jaringan |
 | 05 | [Optimisasi Portofolio & Teknik Lanjutan](04_optimisation/05_portfolio_optimization_and_advanced_techniques.ipynb) | Menengah | Markowitz, frontier efisien, CVXPY, diagnosis ketidaklayakan |
 
-#### 🧠 Pilar 5 — AI Agentik
+</details>
 
-Lihat tabel lengkap di [bagian English](#-pillar-5--agentic-ai) di atas — semua notebook dilengkapi badge Colab.
+#### 🧠 Pilar 5 — AI Agentik (32 notebook)
+
+Lihat tabel lengkap di [bagian English](#-pillar-5--agentic-ai-32-notebooks) di atas — semua notebook dilengkapi badge Colab.
 
 ---
 
