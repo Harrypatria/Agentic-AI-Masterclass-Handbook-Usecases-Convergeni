@@ -1,138 +1,264 @@
 <div align="center">
 
-# Agentic AI
-### Building AI Agents and Retrieval Systems
+# Masterclass Convergence Cookbook
+### Data Engineering · Statistics · Machine Learning · Optimisation · Agentic AI
 
-**A Masterclass in LLM Agents, RAG, and Production Deployment**
+**A Unified Data Science Masterclass — All Powered by SQLite**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22049522.svg)](https://doi.org/10.5281/zenodo.22049522)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![License](https://img.shields.io/badge/License-Educational%20Use-2EA44F)](#permitted-use)
-[![Publisher](https://img.shields.io/badge/Publisher-Patria%20%26%20Co.-111111)](https://www.patriaco.co.uk)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab)
+[![License](https://img.shields.io/badge/License-Educational%20Use-2EA44F)](#license)
+[![Stars](https://img.shields.io/github/stars/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab?style=social)](https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22049522.svg)](https://doi.org/10.5281/zenodo.22049522)
 
-**Official code supplement** to the handbook  
-*First Edition · Glasgow 2026 · Published exclusively on [Convergeni](https://convergeni.com)*
+**[🇬🇧 English](#english-guide)** · **[🇮🇩 Bahasa Indonesia](#panduan-bahasa-indonesia)**
 
-[**Purchase the Handbook**](https://convergeni.com/browsebooks) · [DOI](https://doi.org/10.5281/zenodo.22049522) · [Publisher](https://www.patriaco.co.uk)
+*Every notebook runs with one click on Google Colab — zero setup required.*
 
 </div>
 
 ---
 
-## Get the Handbook
+<a id="english-guide"></a>
 
-The complete handbook is available **exclusively** on the Convergeni platform:
+## 🇬🇧 English Guide
 
-**→ [https://convergeni.com/browsebooks](https://convergeni.com/browsebooks)**
+### What Is This?
 
-Purchase and access the full text, worked case studies, and supporting materials directly from the official distribution platform. This code repository is the companion resource for readers of the published handbook.
+This repository is a **complete, beginner-to-intermediate data science masterclass** that teaches five interconnected pillars through a single, unified technology: **SQLite**. Every concept — from database normalization to vehicle routing optimization — is demonstrated with executable Jupyter notebooks that create their own data, run their own analysis, and visualize their own results.
 
----
+No cloud databases. No paid APIs for the core content. Just `pip install` and run.
 
-## Overview
+### Why SQLite as the Backbone?
 
-This repository is the complete, production-ready code companion to *Agentic AI: Building AI Agents and Retrieval Systems*.
+SQLite ships with Python. It requires zero configuration, zero servers, and zero credentials. By anchoring every pillar on SQLite, we eliminate the #1 barrier to learning: **environment setup**. Whether you're on Google Colab, a local VS Code instance, or a Raspberry Pi, the notebooks just work.
 
-It contains every runnable example from all **sixteen chapters**, organised one folder per chapter. Each example ships as both a plain `.py` script and a fully executed `.ipynb` notebook with real output saved inline.
+### Architecture — How the 5 Pillars Connect
 
-Every line of code was executed live before it was written into the handbook. Where a chapter builds on earlier material, the dependency is resolved inside the file itself, so each script runs standalone unless its own docstring states otherwise.
+```mermaid
+graph LR
+    A["🏗️ 01 Data Engineering<br/>SQLite · SQL · ETL"] --> B["📐 02 Statistics<br/>Distributions · Testing"]
+    B --> C["🤖 03 Machine Learning<br/>Features · Models · Evaluation"]
+    C --> D["⚡ 04 Optimisation<br/>LP · VRP · OR-Tools"]
+    D --> E["🧠 05 Agentic AI<br/>Agents · RAG · LLMs"]
+    E -.->|"Agent Memory<br/>stored in SQLite"| A
 
----
-
-## Chapter Structure
-
-| # | Chapter |
-|---|---------|
-| 01 | Foundations of Artificial Intelligence and the Agentic Paradigm |
-| 02 | Prompt Engineering — Twenty Techniques from Zero-Shot to Optimisation |
-| 03 | Retrieval-Augmented Generation Foundations |
-| 04 | Advanced RAG Patterns, Evaluation, and Production Case Studies |
-| 05 | Programming Foundations for AI Engineering |
-| 06 | Building Your First AI Agent |
-| 07 | No-Code Agent Automation with n8n |
-| 08 | Advanced Agent Architectures & Multi-Agent Orchestration |
-| 09 | Reasoning Strategies, Human-in-the-Loop, and Observability |
-| 10 | Machine Learning Integration for Agentic Systems |
-| 11 | Multimodal Agents and Fine-Tuning with LoRA & QLoRA |
-| 12 | Deploying Agentic AI to Production |
-| 13 | Security, Cost, and CI/CD for Production AI Systems |
-| 14 | The ITDO Framework — From Prediction to Operational Action |
-| 15 | Capstone Project — From Scoping to Demo Day |
-| 16 | Real-World Agent Patterns & Case Studies from the Field |
-
-
-Each chapter folder holds numbered scripts (`01_...py`, `02_...py`, …) and matching notebooks. Module docstrings name the exact handbook section, list required API keys or GPU needs, and note any adaptations made for standalone execution.
-
-Chapters 10, 12 and 14 include the real `diabetes.csv` dataset and a trained model file so the ML walkthrough, FastAPI deployment and SHAP explainability run immediately.
-
----
-
-## AI Engineering
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                     AGENTIC AI SYSTEM                        │
-├──────────────┬──────────────┬──────────────┬─────────────────┤
-│   Retrieval  │ Augmentation │  Reasoning   │   Evaluation    │
-├──────────────┴──────────────┴──────────────┴─────────────────┤
-│             Knowledge · Data · Models · Tools                │
-├──────────────────────────────────────────────────────────────┤
-│          API · Backend · Analytical Layer · Frontend         │
-├──────────────────────────────────────────────────────────────┤
-│        MLOps · Cloud · Monitoring · AI Guardrails            │
-└──────────────────────────────────────────────────────────────┘
+    style A fill:#4CAF50,color:#fff
+    style B fill:#2196F3,color:#fff
+    style C fill:#FF9800,color:#fff
+    style D fill:#9C27B0,color:#fff
+    style E fill:#F44336,color:#fff
 ```
 
-## Notebooks
+**Data flows left to right:** raw data is engineered (Pillar 1), analyzed statistically (Pillar 2), modeled with ML (Pillar 3), optimized for decisions (Pillar 4), and orchestrated by intelligent agents (Pillar 5) — which store their memory back in SQLite, completing the loop.
 
-Every `.py` file is mirrored as a fully executed `.ipynb` notebook:
+---
 
-- Split into the same numbered steps as separate cells  
-- Preceded by short markdown cells explaining the logic  
-- Executed top-to-bottom inside the chapter folder (relative paths resolve correctly)  
-- Real printed values, tables and errors saved inline  
+### 📚 Complete Curriculum
 
-A small number of cells cannot produce real results in a clean checkout and state this clearly:
+#### 🏗️ Pillar 1 — Data Engineering with SQLite
 
-- Cells requiring `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` or `COHERE_API_KEY` when keys were not set at build time  
-- **Chapter 11** QLoRA fine-tuning (requires CUDA GPU + multi-gigabyte model download)  
-- **Chapter 4** `raglite` insert API and Ragas evaluation (upstream library version drift)  
-- **Chapter 6** LangChain `AgentExecutor` (moved to `langgraph.prebuilt` in LangChain 1.x)
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [Database Normalization: UNF → 3NF](01_data_engineering/01_database_normalization_UNF_to_3NF.ipynb) | Beginner | Functional dependencies, 1NF/2NF/3NF, ER diagrams | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/01_database_normalization_UNF_to_3NF.ipynb) |
+| 02 | [Advanced SQL & Window Functions](01_data_engineering/02_advanced_sql_queries_and_window_functions.ipynb) | Intermediate | CTEs, ROW_NUMBER, LAG/LEAD, moving averages | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/02_advanced_sql_queries_and_window_functions.ipynb) |
+| 03 | [Customer Data Management & Analytics](01_data_engineering/03_customer_data_management_and_analytics.ipynb) | Intermediate | RFM analysis, cohort analysis, CLV estimation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/03_customer_data_management_and_analytics.ipynb) |
+| 04 | [Healthcare Analytics](01_data_engineering/04_healthcare_analytics_with_sqlite.ipynb) | Intermediate | Patient flow, readmission rates, treatment efficacy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/04_healthcare_analytics_with_sqlite.ipynb) |
+| 05 | [Time Series Analysis & Visualization](01_data_engineering/05_time_series_analysis_and_visualization.ipynb) | Intermediate | Seasonality, trends, moving averages, YoY comparison | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/05_time_series_analysis_and_visualization.ipynb) |
+| 06 | [Geographic Data Visualization](01_data_engineering/06_geographic_data_visualization.ipynb) | Intermediate | Haversine distance, spatial queries, Folium maps | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/06_geographic_data_visualization.ipynb) |
+| 07 | [Interactive Dashboard with Plotly](01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) | Intermediate | Plotly subplots, KPI cards, executive dashboards | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) |
+
+#### 📐 Pillar 2 — Statistics
+
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [Descriptive Statistics & Distribution Analysis](02_statistics/01_descriptive_and_distribution_analysis.ipynb) | Beginner | Mean, IQR, skewness, KDE, normality tests, CLT | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/01_descriptive_and_distribution_analysis.ipynb) |
+| 02 | [Hypothesis Testing & A/B Experiments](02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) | Intermediate | Welch's t-test, Chi-Square, Cohen's d, power analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) |
+
+#### 🤖 Pillar 3 — Machine Learning
+
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [SQL Feature Engineering & Tabular ML](03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) | Intermediate | Window features, train/test split, RF, GBM, RMSE | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) |
+| 02 | [Model Evaluation & Prediction Logging](03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) | Intermediate | ROC-AUC, cross-validation, GridSearchCV, SQLite logging | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) |
+
+#### ⚡ Pillar 4 — Optimisation
+
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [Resource Allocation & Linear Programming](04_optimisation/01_resource_allocation_linear_programming.ipynb) | Beginner | LP formulation, OR-Tools GLOP, shadow prices | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/01_resource_allocation_linear_programming.ipynb) |
+| 02 | [Healthcare & Supply Chain Routing (VRP)](04_optimisation/02_healthcare_supply_routing_vrp.ipynb) | Intermediate | CVRP, time windows, route optimization, OR-Tools | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/04_optimisation/02_healthcare_supply_routing_vrp.ipynb) |
+
+#### 🧠 Pillar 5 — Agentic AI
+
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [Foundations of AI & the Agentic Paradigm](05_agentic_ai/chapter_01/01_tracing_the_perceive.ipynb) | Beginner | AI history, perception, agency | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_01/01_tracing_the_perceive.ipynb) |
+| 02 | [RAG Foundations — Ingestion Pipeline](05_agentic_ai/chapter_03/01_the_six_stage_ingestion_pipeline.ipynb) | Beginner | Document chunking, embedding, vector store | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_03/01_the_six_stage_ingestion_pipeline.ipynb) |
+| 03 | [A Fifteen-Line RAG Agent](05_agentic_ai/chapter_03/02_a_fifteen_line_rag_agent.ipynb) | Beginner | Minimal RAG implementation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_03/02_a_fifteen_line_rag_agent.ipynb) |
+| 04 | [Hybrid Search](05_agentic_ai/chapter_04/01_hybrid_search.ipynb) | Intermediate | BM25 + vector search fusion | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_04/01_hybrid_search.ipynb) |
+| 05 | [Retrieval Evaluation Harness](05_agentic_ai/chapter_04/02_a_retrieval_evaluation_harness.ipynb) | Intermediate | Precision, recall, NDCG for RAG | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_04/02_a_retrieval_evaluation_harness.ipynb) |
+| 06 | [Natural Language to SQL Tool](05_agentic_ai/chapter_05/01_a_natural_language_to_sql_tool.ipynb) | Intermediate | Text-to-SQL, schema grounding | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_05/01_a_natural_language_to_sql_tool.ipynb) |
+| 07 | [Multi-Tool Investment Analyst](05_agentic_ai/chapter_06/01_a_multi_tool_investment_analyst.ipynb) | Intermediate | Tool-calling agents, financial analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_06/01_a_multi_tool_investment_analyst.ipynb) |
+| 08 | [No-Code Agent Automation (n8n)](05_agentic_ai/chapter_07/01_reading_a_real_n8n_workflow_s_exported_json.ipynb) | Beginner | Workflow JSON parsing, n8n | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_07/01_reading_a_real_n8n_workflow_s_exported_json.ipynb) |
+| 09 | [Multi-Agent Supervisor Team](05_agentic_ai/chapter_08/01_a_three_specialist_supervisor_team.ipynb) | Intermediate | Supervisor pattern, specialist agents | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_08/01_a_three_specialist_supervisor_team.ipynb) |
+| 10 | [Human-in-the-Loop Checkpoint](05_agentic_ai/chapter_09/01_adding_a_human_checkpoint_to_a_real_sequential_pipeline.ipynb) | Intermediate | Interrupt, approval gates | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_09/01_adding_a_human_checkpoint_to_a_real_sequential_pipeline.ipynb) |
+| 11 | [AI Health Copilot](05_agentic_ai/chapter_10/01_the_ai_health_copilot.ipynb) | Intermediate | ML + agent integration, diabetes prediction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_10/01_the_ai_health_copilot.ipynb) |
+| 12 | [Vision Agent](05_agentic_ai/chapter_11/01_a_vision_agent.ipynb) | Intermediate | Multimodal image analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_11/01_a_vision_agent.ipynb) |
+| 13 | [QLoRA Fine-Tuning](05_agentic_ai/chapter_11/02_qlora_fine_tuning.ipynb) | Advanced | 4-bit quantization, LoRA adapters | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_11/02_qlora_fine_tuning.ipynb) |
+| 14 | [Production Docker Deployment](05_agentic_ai/chapter_12/01_a_real_multi_service_docker_compose_file.ipynb) | Intermediate | Docker Compose, FastAPI service | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_12/01_a_real_multi_service_docker_compose_file.ipynb) |
+| 15 | [Security & Rate Limiting](05_agentic_ai/chapter_13/01_hardening_the_chapter_12_deployment_with_rate_limiting_and_i.ipynb) | Intermediate | API hardening, CI/CD | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_13/01_hardening_the_chapter_12_deployment_with_rate_limiting_and_i.ipynb) |
+| 16 | [SHAP Explainability](05_agentic_ai/chapter_14/01_real_shap_values.ipynb) | Intermediate | SHAP values, model interpretability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/chapter_14/01_real_shap_values.ipynb) |
+| 17 | [SQL RAG Agent (Bahasa Indonesia)](05_agentic_ai/additional_chapter/sql_rag_patria.ipynb) | Intermediate | SQL + RAG, bilingual demo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/additional_chapter/sql_rag_patria.ipynb) |
+| 18 | [SQL RAG Agent (English)](05_agentic_ai/additional_chapter/sql_rag_patria_en.ipynb) | Intermediate | SQL + RAG, English version | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab/blob/main/05_agentic_ai/additional_chapter/sql_rag_patria_en.ipynb) |
+
+---
+
+### 🚀 Quick Start
+
+#### Option 1: Google Colab (Recommended — Zero Setup)
+
+1. Click any **Open in Colab** badge above
+2. The notebook auto-installs dependencies and creates its SQLite database
+3. Run all cells (`Runtime → Run All`) — done!
+
+#### Option 2: Local Environment
 
 ```bash
-jupyter notebook chapter_10/01_the_ai_health_copilot.ipynb
-```
-```Set up
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-```
-```Citation
-@book{patria2026agentic,
-  author    = {Patria, Harry and Setiadi, Felix A.},
-  title     = {Agentic AI: Building AI Agents and Retrieval Systems},
-  subtitle  = {A Masterclass in LLM Agents, RAG, and Production Deployment},
-  year      = {2026},
-  publisher = {Patria \& Co.},
-  doi       = {10.5281/zenodo.22049522},
-  url       = {https://doi.org/10.5281/zenodo.22049522}
-}
+git clone https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab.git
+cd SQLite_Advanced_Tutorial_Google_Colab
+pip install -r requirements.txt
+jupyter notebook
 ```
 
+---
+
+### 🌟 Star This Repo
+
+If you find this useful, please ⭐ **star this repository** and share it with your network. Every star helps more learners discover this free resource.
+
+**[→ Star on GitHub](https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab)**
+
+---
+
+<a id="panduan-bahasa-indonesia"></a>
+
+## 🇮🇩 Panduan Bahasa Indonesia
+
+### Apa Ini?
+
+Repositori ini adalah **masterclass ilmu data lengkap, dari pemula hingga menengah**, yang mengajarkan lima pilar saling terhubung melalui satu teknologi terpadu: **SQLite**. Setiap konsep — mulai dari normalisasi database hingga optimisasi rute kendaraan — ditunjukkan dengan notebook Jupyter yang dapat dieksekusi, membuat datanya sendiri, menjalankan analisisnya sendiri, dan memvisualisasikan hasilnya sendiri.
+
+Tanpa database cloud. Tanpa API berbayar untuk konten inti. Cukup `pip install` dan jalankan.
+
+### Mengapa SQLite sebagai Fondasi?
+
+SQLite sudah termasuk dalam Python. Tidak memerlukan konfigurasi, server, atau kredensial. Dengan mendasarkan setiap pilar pada SQLite, kita menghilangkan hambatan #1 dalam belajar: **pengaturan lingkungan**. Baik Anda di Google Colab, VS Code lokal, atau Raspberry Pi, notebook langsung berjalan.
+
+### Arsitektur — Bagaimana 5 Pilar Terhubung
+
+```mermaid
+graph LR
+    A["🏗️ 01 Rekayasa Data<br/>SQLite · SQL · ETL"] --> B["📐 02 Statistik<br/>Distribusi · Pengujian"]
+    B --> C["🤖 03 Machine Learning<br/>Fitur · Model · Evaluasi"]
+    C --> D["⚡ 04 Optimisasi<br/>LP · VRP · OR-Tools"]
+    D --> E["🧠 05 AI Agentik<br/>Agen · RAG · LLM"]
+    E -.->|"Memori Agen<br/>disimpan di SQLite"| A
+
+    style A fill:#4CAF50,color:#fff
+    style B fill:#2196F3,color:#fff
+    style C fill:#FF9800,color:#fff
+    style D fill:#9C27B0,color:#fff
+    style E fill:#F44336,color:#fff
 ```
+
+**Data mengalir dari kiri ke kanan:** data mentah direkayasa (Pilar 1), dianalisis secara statistik (Pilar 2), dimodelkan dengan ML (Pilar 3), dioptimalkan untuk keputusan (Pilar 4), dan diorkestrasi oleh agen cerdas (Pilar 5) — yang menyimpan memori mereka kembali di SQLite, melengkapi siklus.
+
+---
+
+### 📚 Kurikulum Lengkap
+
+#### 🏗️ Pilar 1 — Rekayasa Data dengan SQLite
+
+| # | Notebook | Tingkat | Konsep Utama |
+|---|----------|---------|-------------|
+| 01 | [Normalisasi Database: UNF → 3NF](01_data_engineering/01_database_normalization_UNF_to_3NF.ipynb) | Pemula | Dependensi fungsional, 1NF/2NF/3NF, diagram ER |
+| 02 | [SQL Lanjutan & Fungsi Window](01_data_engineering/02_advanced_sql_queries_and_window_functions.ipynb) | Menengah | CTE, ROW_NUMBER, LAG/LEAD, rata-rata bergerak |
+| 03 | [Manajemen Data Pelanggan & Analitik](01_data_engineering/03_customer_data_management_and_analytics.ipynb) | Menengah | Analisis RFM, analisis kohort, estimasi CLV |
+| 04 | [Analitik Kesehatan](01_data_engineering/04_healthcare_analytics_with_sqlite.ipynb) | Menengah | Alur pasien, tingkat rawat inap ulang, efikasi pengobatan |
+| 05 | [Analisis & Visualisasi Deret Waktu](01_data_engineering/05_time_series_analysis_and_visualization.ipynb) | Menengah | Musiman, tren, rata-rata bergerak |
+| 06 | [Visualisasi Data Geografis](01_data_engineering/06_geographic_data_visualization.ipynb) | Menengah | Jarak Haversine, kueri spasial, peta Folium |
+| 07 | [Dasbor Interaktif dengan Plotly](01_data_engineering/07_interactive_dashboard_with_plotly.ipynb) | Menengah | Subplot Plotly, kartu KPI, dasbor eksekutif |
+
+#### 📐 Pilar 2 — Statistik
+
+| # | Notebook | Tingkat | Konsep Utama |
+|---|----------|---------|-------------|
+| 01 | [Statistik Deskriptif & Analisis Distribusi](02_statistics/01_descriptive_and_distribution_analysis.ipynb) | Pemula | Mean, IQR, skewness, KDE, uji normalitas |
+| 02 | [Pengujian Hipotesis & Eksperimen A/B](02_statistics/02_hypothesis_testing_and_ab_experiments.ipynb) | Menengah | Uji-t Welch, Chi-Square, Cohen's d, analisis power |
+
+#### 🤖 Pilar 3 — Machine Learning
+
+| # | Notebook | Tingkat | Konsep Utama |
+|---|----------|---------|-------------|
+| 01 | [Rekayasa Fitur SQL & ML Tabular](03_machine_learning/01_sql_feature_engineering_and_tabular_ml.ipynb) | Menengah | Fitur window, train/test split, RF, GBM |
+| 02 | [Evaluasi Model & Logging Prediksi](03_machine_learning/02_model_evaluation_and_prediction_logging.ipynb) | Menengah | ROC-AUC, validasi silang, GridSearchCV |
+
+#### ⚡ Pilar 4 — Optimisasi
+
+| # | Notebook | Tingkat | Konsep Utama |
+|---|----------|---------|-------------|
+| 01 | [Alokasi Sumber Daya & Pemrograman Linear](04_optimisation/01_resource_allocation_linear_programming.ipynb) | Pemula | Formulasi LP, OR-Tools GLOP, harga bayangan |
+| 02 | [Rute Kesehatan & Rantai Pasok (VRP)](04_optimisation/02_healthcare_supply_routing_vrp.ipynb) | Menengah | CVRP, jendela waktu, optimisasi rute |
+
+#### 🧠 Pilar 5 — AI Agentik
+
+Lihat tabel lengkap di [bagian English](#-pillar-5--agentic-ai) di atas — semua notebook dilengkapi badge Colab.
+
+---
+
+### 🚀 Mulai Cepat
+
+#### Opsi 1: Google Colab (Disarankan — Tanpa Pengaturan)
+
+1. Klik badge **Open in Colab** di tabel di atas
+2. Notebook otomatis memasang dependensi dan membuat database SQLite-nya
+3. Jalankan semua sel (`Runtime → Run All`) — selesai!
+
+#### Opsi 2: Lingkungan Lokal
+
+```bash
+git clone https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab.git
+cd SQLite_Advanced_Tutorial_Google_Colab
 pip install -r requirements.txt
+jupyter notebook
 ```
+
+---
+
+### 🌟 Beri Bintang Repo Ini
+
+Jika Anda merasa ini bermanfaat, silakan ⭐ **beri bintang repositori ini** dan bagikan ke jaringan Anda. Setiap bintang membantu lebih banyak pelajar menemukan sumber daya gratis ini.
+
+**[→ Beri Bintang di GitHub](https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab)**
+
+---
+
+## License
+
+This repository is provided for **educational and personal learning purposes**. All content is original work.
+
+**Published exclusively on [Convergeni](https://convergeni.com)**
 
 ---
 
 <div align="center">
-👤 Author
 
-**Dr. Harry Patria**
-*Chief Data & AI Officer | Patria & Co. | Principal AI Software Engineer *
+**Made with 💡 by Harry Patria**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Harrypatria-181717?logo=github)](https://github.com/Harrypatria)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harrypatria-0077B5?logo=linkedin)](https://www.linkedin.com/in/harrypatria/)
-[![Patria & Co.](https://img.shields.io/badge/Patria%20%26%20Co.-patriaco.co.uk-FF6B35)](https://www.patriaco.co.uk)
+*First Edition · Glasgow 2026*
 
----
+[Convergeni](https://convergeni.com) · [Patria & Co.](https://www.patriaco.co.uk) · [DOI: 10.5281/zenodo.22049522](https://doi.org/10.5281/zenodo.22049522)
+
+</div>
