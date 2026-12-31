@@ -1,56 +1,67 @@
-# Agentic AI: Building AI Agents and Retrieval Systems
-# A Masterclass in LLM Agents, RAG, and Production Deployment
-#
-# Full dependency list across all sixteen chapters' code examples.
-# Install everything with: pip install -r requirements.txt
-# Or install only what a specific chapter needs, per that chapter's own
-# module docstring and the book's own "Installation and Package
-# Requirements" front matter section.
-#
-# Python 3.10 or later is assumed throughout.
+# ============================================================
+# Masterclass Convergence Cookbook — All 5 Pillars
+# Install: pip install -r requirements.txt
+# Python 3.10+ required
+# ============================================================
 
-# LLM provider SDKs
-openai
-anthropic
+# --- Core ---
+numpy>=1.24.0
+pandas>=2.0.0
+jupyter>=1.0.0
+notebook>=7.0.0
+nbformat>=5.9.0
 
-# Agent frameworks and orchestration
-langchain
-langchain-openai
-langgraph
-phidata
+# --- 01 Data Engineering (SQLite + Visualisation) ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+folium>=0.14.0
+
+# --- 02 Statistics ---
+scipy>=1.11.0
+statsmodels>=0.14.0
+
+# --- 03 Machine Learning ---
+scikit-learn>=1.3.0
+
+# --- 04 Optimisation (Google OR-Tools) ---
+ortools>=9.7
+
+# --- 05 Agentic AI (optional — requires API keys) ---
+openai>=1.0.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langgraph>=0.0.20
+phidata>=2.0.0
 
 # Retrieval, vector stores, and evaluation
-chromadb
-lancedb
-raglite
-rerankers
-ragas
-duckduckgo-search
+chromadb>=0.4.0
+lancedb>=0.4.0
+raglite>=0.1.0
+rerankers>=0.1.0
+ragas>=0.1.0
+duckduckgo-search>=4.0.0
 
-# Data, machine learning, and explainability
-pandas
-numpy
-scikit-learn
-shap
-yfinance
+# Data & explainability
+shap>=0.43.0
+yfinance>=0.2.0
 
-# Fine-tuning (needs a CUDA-capable GPU; see Chapter 11)
-torch
-transformers
-peft
-bitsandbytes
-accelerate
-datasets
+# Fine-tuning (needs CUDA GPU — see 05_agentic_ai/chapter_11)
+transformers>=4.36.0
+datasets>=2.16.0
+peft>=0.7.0
+bitsandbytes>=0.42.0
+accelerate>=0.25.0
+trl>=0.7.0
 
-# Validation, serving, and security
-pydantic
-fastapi
-uvicorn[standard]
-starlette
-slowapi
-httpx
-nest_asyncio  # lets asyncio.run() nest inside a Jupyter kernel's own event loop
-tiktoken
-python-dotenv
-PyYAML
-pytest
+# Serving & security
+pydantic>=2.0.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+starlette>=0.27.0
+slowapi>=0.1.0
+httpx>=0.25.0
+nest_asyncio>=1.5.0
+tiktoken>=0.5.0
+python-dotenv>=1.0.0
+PyYAML>=6.0.0
