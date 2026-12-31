@@ -1,0 +1,12 @@
+# Pillar 5 — Agentic AI (requires API keys for LLM notebooks)
+openai>=1.0.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langgraph>=0.0.20
+lancedb>=0.4.0
+chromadb>=0.4.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+numpy>=1.24.0
+streamlit>=1.30.0
