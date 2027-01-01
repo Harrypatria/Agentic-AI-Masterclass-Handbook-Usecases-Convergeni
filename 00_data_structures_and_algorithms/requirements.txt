@@ -1,0 +1,3 @@
+# Pillar 0 — Data Structures & Algorithms
+# Pure Python — only matplotlib needed for visualizations
+matplotlib>=3.7.0

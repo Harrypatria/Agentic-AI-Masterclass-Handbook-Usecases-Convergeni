@@ -1,7 +1,7 @@
 <div align="center">
 
 # Masterclass Convergence Cookbook
-### Data Engineering · Statistics · Machine Learning · Optimisation · Agentic AI
+### DSA Foundations · Data Engineering · Statistics · Machine Learning · Optimisation · Agentic AI
 
 **A Unified Data Science Masterclass — All Powered by SQLite**
 
@@ -26,7 +26,7 @@
 
 ### What Is This?
 
-This repository is a **complete, beginner-to-intermediate data science masterclass** that teaches five interconnected pillars through a single, unified technology: **SQLite**. Every concept — from database normalization to vehicle routing optimization — is demonstrated with executable Jupyter notebooks that create their own data, run their own analysis, and visualize their own results.
+This repository is a **complete, beginner-to-intermediate data science masterclass** that teaches six interconnected pillars — starting from foundational **Data Structures & Algorithms** all the way to **Agentic AI**. Every concept is demonstrated with executable Jupyter notebooks that create their own data, run their own analysis, and visualize their own results.
 
 No cloud databases. No paid APIs for the core content. Just `pip install` and run.
 
@@ -34,16 +34,18 @@ No cloud databases. No paid APIs for the core content. Just `pip install` and ru
 
 SQLite ships with Python. It requires zero configuration, zero servers, and zero credentials. By anchoring every pillar on SQLite, we eliminate the #1 barrier to learning: **environment setup**. Whether you're on Google Colab, a local VS Code instance, or a Raspberry Pi, the notebooks just work.
 
-### Architecture — How the 5 Pillars Connect
+### Architecture — How the 6 Pillars Connect
 
 ```mermaid
 graph LR
-    A["🏗️ 01 Data Engineering<br/>SQLite · SQL · ETL"] --> B["📐 02 Statistics<br/>Distributions · Testing"]
+    Z["🧱 00 DSA Foundations<br/>Structures · Algorithms"] --> A["🏗️ 01 Data Engineering<br/>SQLite · SQL · ETL"]
+    A --> B["📐 02 Statistics<br/>Distributions · Testing"]
     B --> C["🤖 03 Machine Learning<br/>Features · Models · Evaluation"]
     C --> D["⚡ 04 Optimisation<br/>LP · VRP · OR-Tools"]
     D --> E["🧠 05 Agentic AI<br/>Agents · RAG · LLMs"]
     E -.->|"Agent Memory<br/>stored in SQLite"| A
 
+    style Z fill:#607D8B,color:#fff
     style A fill:#4CAF50,color:#fff
     style B fill:#2196F3,color:#fff
     style C fill:#FF9800,color:#fff
@@ -51,11 +53,41 @@ graph LR
     style E fill:#F44336,color:#fff
 ```
 
-**Data flows left to right:** raw data is engineered (Pillar 1), analyzed statistically (Pillar 2), modeled with ML (Pillar 3), optimized for decisions (Pillar 4), and orchestrated by intelligent agents (Pillar 5) — which store their memory back in SQLite, completing the loop.
+**Start from the foundation:** DSA (Pillar 0) builds your programming fundamentals. Then data is engineered (Pillar 1), analyzed statistically (Pillar 2), modeled with ML (Pillar 3), optimized for decisions (Pillar 4), and orchestrated by intelligent agents (Pillar 5) — which store their memory back in SQLite, completing the loop.
 
 ---
 
 ### 📚 Complete Curriculum
+
+#### 🧱 Pillar 0 — Data Structures & Algorithms (20 notebooks)
+
+<details>
+<summary>📖 Click to expand — Variables, Lists, Sorting, Trees, Graphs, Dynamic Programming</summary>
+
+| # | Notebook | Level | Key Concepts | Colab |
+|---|----------|-------|-------------|-------|
+| 01 | [Variables & Data Types](00_data_structures_and_algorithms/01_variables_and_data_types.ipynb) | Beginner | int, float, str, bool, type casting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/01_variables_and_data_types.ipynb) |
+| 02 | [Lists & Arrays](00_data_structures_and_algorithms/02_lists_and_arrays.ipynb) | Beginner | Indexing, slicing, list methods | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/02_lists_and_arrays.ipynb) |
+| 03 | [Strings & Text Processing](00_data_structures_and_algorithms/03_strings_and_text_processing.ipynb) | Beginner | Slicing, methods, palindromes | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/03_strings_and_text_processing.ipynb) |
+| 04 | [Tuples & Sets](00_data_structures_and_algorithms/04_tuples_and_sets.ipynb) | Beginner | Immutability, set operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/04_tuples_and_sets.ipynb) |
+| 05 | [Dictionaries & Hash Maps](00_data_structures_and_algorithms/05_dictionaries_and_hashmaps.ipynb) | Beginner | Key-value pairs, hashing | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/05_dictionaries_and_hashmaps.ipynb) |
+| 06 | [Stacks](00_data_structures_and_algorithms/06_stacks.ipynb) | Beginner | LIFO, push/pop, bracket matching | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/06_stacks.ipynb) |
+| 07 | [Queues](00_data_structures_and_algorithms/07_queues.ipynb) | Beginner | FIFO, deque, circular queue | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/07_queues.ipynb) |
+| 08 | [Linked Lists](00_data_structures_and_algorithms/08_linked_lists.ipynb) | Beginner | Singly linked list, traversal | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/08_linked_lists.ipynb) |
+| 09 | [Recursion Fundamentals](00_data_structures_and_algorithms/09_recursion_fundamentals.ipynb) | Beginner | Base case, factorial, Fibonacci | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/09_recursion_fundamentals.ipynb) |
+| 10 | [Bubble & Selection Sort](00_data_structures_and_algorithms/10_bubble_and_selection_sort.ipynb) | Beginner | Step-by-step sorting, swaps | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/10_bubble_and_selection_sort.ipynb) |
+| 11 | [Insertion & Merge Sort](00_data_structures_and_algorithms/11_insertion_and_merge_sort.ipynb) | Beginner | Divide-and-conquer, merge | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/11_insertion_and_merge_sort.ipynb) |
+| 12 | [Quick Sort](00_data_structures_and_algorithms/12_quick_sort.ipynb) | Intermediate | Pivot, partitioning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/12_quick_sort.ipynb) |
+| 13 | [Linear & Binary Search](00_data_structures_and_algorithms/13_linear_and_binary_search.ipynb) | Beginner | Sequential vs binary search | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/13_linear_and_binary_search.ipynb) |
+| 14 | [Trees & Binary Trees](00_data_structures_and_algorithms/14_trees_and_binary_trees.ipynb) | Intermediate | Nodes, edges, traversals | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/14_trees_and_binary_trees.ipynb) |
+| 15 | [Binary Search Trees](00_data_structures_and_algorithms/15_binary_search_trees.ipynb) | Intermediate | Insert, search, delete | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/15_binary_search_trees.ipynb) |
+| 16 | [Heaps & Priority Queues](00_data_structures_and_algorithms/16_heaps_and_priority_queues.ipynb) | Intermediate | Min-heap, max-heap, heapq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/16_heaps_and_priority_queues.ipynb) |
+| 17 | [Graphs — Introduction](00_data_structures_and_algorithms/17_graphs_introduction.ipynb) | Intermediate | Adjacency list/matrix | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/17_graphs_introduction.ipynb) |
+| 18 | [Graph Traversal — BFS & DFS](00_data_structures_and_algorithms/18_graph_traversal_bfs_dfs.ipynb) | Intermediate | Breadth-first, depth-first | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/18_graph_traversal_bfs_dfs.ipynb) |
+| 19 | [Dynamic Programming Basics](00_data_structures_and_algorithms/19_dynamic_programming_basics.ipynb) | Intermediate | Memoization, tabulation, knapsack | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/19_dynamic_programming_basics.ipynb) |
+| 20 | [Big-O & Algorithm Analysis](00_data_structures_and_algorithms/20_big_o_and_algorithm_analysis.ipynb) | Beginner | Time/space complexity, benchmarks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni/blob/main/00_data_structures_and_algorithms/20_big_o_and_algorithm_analysis.ipynb) |
+
+</details>
 
 #### 🏗️ Pillar 1 — Data Engineering with SQLite (7 notebooks)
 
