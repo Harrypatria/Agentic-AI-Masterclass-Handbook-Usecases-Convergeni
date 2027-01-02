@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 546" width="1200" height="546" role="img" aria-labelledby="pt-title pt-desc">
+  <title id="pt-title">Periodic Table of Convergence</title>
+  <desc id="pt-desc">Stepped 10x4 periodic matrix organizing 28 elements across Pillars 00-05, solvers, agents, and dual .py and .ipynb formats.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pt-tile {
+      animation: pt-reveal 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .pt-d1 { animation-delay: 0s; }
+    .pt-d2 { animation-delay: 0.22s; }
+    .pt-d3 { animation-delay: 0.44s; }
+    .pt-d4 { animation-delay: 0.66s; }
+    .pt-share {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pt-grow 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes pt-reveal {
+      0% { opacity: 0.25; transform: translateY(5px); }
+      18%, 80% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0.25; transform: translateY(5px); }
+    }
+    @keyframes pt-grow {
+      0% { transform: scaleX(0.08); }
+      22%, 80% { transform: scaleX(1); }
+      94%, 100% { transform: scaleX(0.08); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pt-tile, .pt-share {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">PERIODIC TABLE OF CONVERGENCE</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">28 ELEMENTS · 6 PILLARS · 82 .IPYNB</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <g transform="translate(26, 66)">
+    <rect x="0" y="0" width="96" height="62" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" />
+    <text x="8" y="14" class="mono" font-size="8" fill="var(--muted)">28</text>
+    <text x="88" y="14" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">OP</text>
+    <text x="8" y="36" font-size="18" font-weight="800" fill="var(--accent)">Ml</text>
+    <text x="8" y="48" class="mono" font-size="7.5" fill="var(--ink-2)">Memory Loop</text>
+    <rect x="8" y="53" width="80" height="3" rx="1" fill="var(--accent)" />
+    <text x="110" y="22" class="mono" font-size="9" fill="var(--ink-2)">Index · Group Code (CH / FW / OP / FM)</text>
+    <text x="110" y="38" class="mono" font-size="9" fill="var(--muted)">Royal Blue tiles mark core architecture gates</text>
+    <text x="110" y="54" class="mono" font-size="9" fill="var(--muted)">Inline bar indicates companion coverage</text>
+  </g>
+
+  <g transform="translate(640, 82)">
+    <text x="0" y="-6" class="mono" font-size="8.5" letter-spacing="0.06em" fill="var(--muted)">DOMAIN SHARE (28 ELEMENTS)</text>
+    <rect x="0" y="0" width="534" height="10" rx="2" fill="var(--track)" />
+    <rect class="pt-share" x="0" y="0" width="160" height="10" rx="2" fill="var(--g3)" />
+    <rect class="pt-share" x="164" y="0" width="130" height="10" rx="2" fill="var(--g2)" />
+    <rect class="pt-share" x="298" y="0" width="128" height="10" rx="2" fill="var(--g1)" />
+    <rect class="pt-share" x="430" y="0" width="104" height="10" rx="2" fill="var(--accent)" />
+    <text x="0" y="26" class="mono" font-size="8.5" fill="var(--muted)">00 DSA · 01-03 SQL/ML · 04 Solvers · 05 Agents &amp; Use Cases</text>
+  </g>
+
+  <!-- Row 1 (2 corner capstones) -->
+  <g transform="translate(26, 148)">
+    <g class="pt-tile pt-d1">
+      <rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1.2" />
+      <text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">01</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text>
+      <text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ap</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Paradigm</text>
+      <rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" />
+    </g>
+    <g transform="translate(1044, 0)"><g class="pt-tile pt-d1">
+      <rect width="104" height="78" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.3" />
+      <text x="10" y="16" class="mono" font-size="8.5" fill="var(--accent)">28</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">OP</text>
+      <text x="10" y="42" font-size="22" font-weight="800" fill="var(--accent)">Ml</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink)">Memory Loop</text>
+      <rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" />
+    </g></g>
+  </g>
+
+  <!-- Row 2 (8 tiles) -->
+  <g transform="translate(26, 238)">
+    <g transform="translate(0,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">02</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Pe</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">20 Prompts</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(116,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--accent)">03</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--accent)">Rg</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink)">RAG Core</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" /></g></g>
+    <g transform="translate(232,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--accent)">04</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--accent)">Ev</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink)">RAGAS Eval</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" /></g></g>
+    <g transform="translate(348,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">05</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Py</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Python 3</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" /></g></g>
+    <g transform="translate(696,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">17</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FM</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Sc</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">.py Scripts</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(812,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">18</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FM</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Nb</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">.ipynb Runs</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+    <g transform="translate(928,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">19</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FW</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Lg</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">LangGraph</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(1044,0)"><g class="pt-tile pt-d2"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">20</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FW</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Fa</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">FastAPI</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+  </g>
+
+  <!-- Row 3 (10 tiles) -->
+  <g transform="translate(26, 328)">
+    <g transform="translate(0,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">06</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ag</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">First Agent</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(116,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">07</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">N8</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">n8n Flows</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" /></g></g>
+    <g transform="translate(232,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">08</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ma</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Multi-Agent</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+    <g transform="translate(348,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--accent)">09</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--accent)">Hi</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink)">HITL Gate</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" /></g></g>
+    <g transform="translate(464,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">10</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ml</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">ML Hybrid</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(580,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">11</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Lr</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">LoRA/QLoRA</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(696,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">12</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Dp</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Deploy Prod</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+    <g transform="translate(812,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--accent)">13</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--accent)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--accent)">Ci</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink)">Sec · CI/CD</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" /></g></g>
+    <g transform="translate(928,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">15</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Cp</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Capstone</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(1044,0)"><g class="pt-tile pt-d3"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">16</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Cs</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Case Study</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+  </g>
+
+  <!-- Row 4 (8 tiles) -->
+  <g transform="translate(142, 418)">
+    <g transform="translate(0,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">21</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">OP</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Tr</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">If Trigger</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--accent)" /></g></g>
+    <g transform="translate(116,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">22</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">OP</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Dg</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Diagnose</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+    <g transform="translate(232,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">23</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">OP</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ox</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Optimise</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g1)" /></g></g>
+    <g transform="translate(348,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">24</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">OP</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Ob</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Observe</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+    <g transform="translate(464,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">25</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">OP</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Co</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Cost Guard</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" /></g></g>
+    <g transform="translate(580,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">26</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FM</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Rq</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">req.txt</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" /></g></g>
+    <g transform="translate(696,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">27</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">FM</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">En</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">.env Keys</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g3)" /></g></g>
+    <g transform="translate(812,0)"><g class="pt-tile pt-d4"><rect width="104" height="78" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" /><text x="10" y="16" class="mono" font-size="8.5" fill="var(--muted)">14</text><text x="94" y="16" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">CH</text><text x="10" y="42" font-size="22" font-weight="800" fill="var(--ink)">Cv</text><text x="10" y="57" class="mono" font-size="8" fill="var(--ink-2)">Convergeni</text><rect x="10" y="65" width="84" height="3" rx="1" fill="var(--g2)" /></g></g>
+  </g>
+
+  <line x1="26" y1="514" x2="1174" y2="514" stroke="var(--rule)" stroke-width="1" />
+  <text x="26" y="532" class="mono" font-size="9" fill="var(--muted)">CH = Pillar 05 Ch. · FW = Frameworks · OP = Ops &amp; Use Cases · FM = Formats (82 .ipynb / 31 .py)</text>
+  <text x="1174" y="532" class="mono" font-size="9" text-anchor="end" fill="var(--accent)">ROYAL BLUE = GATED CORE</text>
+</svg>

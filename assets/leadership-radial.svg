@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-labelledby="lr-title lr-desc">
+  <title id="lr-title">Pillars &amp; Companion Stack</title>
+  <desc id="lr-desc">Exact concentric 270-degree radial chart of the 6 Convergence Cookbook pillars across 82 notebooks (sqrt-scaled), paired with static curriculum and stack ledgers.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.12);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .lr-arc { stroke-dasharray: 100; stroke-dashoffset: 100; animation: lr-sweep 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .lr-a1 { animation-delay: 0s; }
+    .lr-a2 { animation-delay: 0.08s; }
+    .lr-a3 { animation-delay: 0.16s; }
+    .lr-a4 { animation-delay: 0.24s; }
+    .lr-a5 { animation-delay: 0.32s; }
+    .lr-a6 { animation-delay: 0.40s; }
+    .lr-fade { animation: lr-fade 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    @keyframes lr-sweep { 0% { stroke-dashoffset: 100; opacity: 0.25; } 22%, 78% { stroke-dashoffset: 0; opacity: 1; } 94%, 100% { stroke-dashoffset: 100; opacity: 0.25; } }
+    @keyframes lr-fade { 0% { opacity: 0.3; } 20%, 80% { opacity: 1; } 94%, 100% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) {
+      .lr-arc, .lr-fade { animation: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">PILLARS &amp; STACK</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">82 NOTEBOOKS · 6 PILLARS (00 TO 05) · PYTHON &amp; SQLITE</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Subtle radial crosshair & degree ticks (cx=184, cy=224) -->
+  <g stroke="var(--track)" stroke-width="1">
+    <line x1="184" y1="74" x2="184" y2="82" />
+    <line x1="326" y1="224" x2="334" y2="224" />
+    <line x1="184" y1="366" x2="184" y2="374" />
+    <line x1="34" y1="224" x2="42" y2="224" />
+  </g>
+  <text x="184" y="68" class="mono" font-size="7.5" text-anchor="middle" fill="var(--muted)">0°</text>
+  <text x="340" y="227" class="mono" font-size="7.5" text-anchor="start" fill="var(--muted)">90°</text>
+  <text x="184" y="388" class="mono" font-size="7.5" text-anchor="middle" fill="var(--muted)">180°</text>
+  <text x="28" y="227" class="mono" font-size="7.5" text-anchor="end" fill="var(--muted)">270°</text>
+
+  <!-- 6 exact concentric 270-degree tracks (r=134..59, step=15, stroke=9), sqrt-scaled to actual repo counts -->
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <path d="M184 90 A134 134 0 1 1 50 224" stroke="var(--track)" />
+    <path d="M184 105 A119 119 0 1 1 65 224" stroke="var(--track)" />
+    <path d="M184 120 A104 104 0 1 1 80 224" stroke="var(--track)" />
+    <path d="M184 135 A89 89 0 1 1 95 224" stroke="var(--track)" />
+    <path d="M184 150 A74 74 0 1 1 110 224" stroke="var(--track)" />
+    <path d="M184 165 A59 59 0 1 1 125 224" stroke="var(--track)" />
+
+    <path class="lr-arc lr-a1" pathLength="100" d="M184 90 A134 134 0 1 1 54.6 258.7" stroke="var(--accent)" />
+    <path class="lr-arc lr-a2" pathLength="100" d="M184 105 A119 119 0 0 1 208.5 340.5" stroke="var(--g1)" />
+    <path class="lr-arc lr-a3" pathLength="100" d="M184 120 A104 104 0 0 1 286.6 241.1" stroke="var(--accent-hi)" />
+    <path class="lr-arc lr-a4" pathLength="100" d="M184 135 A89 89 0 0 1 272.5 214.8" stroke="var(--g2)" />
+    <path class="lr-arc lr-a5" pathLength="100" d="M184 150 A74 74 0 0 1 243.2 179.6" stroke="var(--g3)" />
+    <path class="lr-arc lr-a6" pathLength="100" d="M184 165 A59 59 0 0 1 231.2 188.6" stroke="var(--g4)" />
+  </g>
+
+  <line x1="184" y1="80" x2="184" y2="176" stroke="var(--rule)" stroke-width="0.75" stroke-dasharray="2 2" />
+
+  <!-- Center total inside r=59 with crisp halo -->
+  <circle cx="184" cy="224" r="46" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.35" stroke-width="1" />
+  <text x="184" y="222" font-size="24" font-weight="800" text-anchor="middle" fill="var(--ink)">82</text>
+  <text x="184" y="238" class="mono" font-size="7.5" letter-spacing="0.08em" text-anchor="middle" fill="var(--muted)">NOTEBOOKS</text>
+
+  <!-- 6-Pillar Legend (exact live repo counts) -->
+  <g transform="translate(358, 92)">
+    <g class="lr-fade">
+      <text x="0" y="0" class="mono" font-size="9" font-weight="700" letter-spacing="0.08em" fill="var(--muted)">6 PILLARS (.IPYNB)</text>
+      <line x1="0" y1="10" x2="216" y2="10" stroke="var(--rule)" />
+
+      <g transform="translate(0, 40)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--accent)" /><text x="15" y="0" font-size="11.5" font-weight="700" fill="var(--ink)">05 Agentic AI</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--accent)">46 nb</text></g>
+      <g transform="translate(0, 76)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--g1)" /><text x="15" y="0" font-size="11.5" font-weight="600" fill="var(--ink-2)">00 DSA Foundations</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--muted)">20 nb</text></g>
+      <g transform="translate(0, 112)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--accent-hi)" /><text x="15" y="0" font-size="11.5" font-weight="600" fill="var(--ink-2)">01 Data Eng</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--muted)">7 nb</text></g>
+      <g transform="translate(0, 148)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--g2)" /><text x="15" y="0" font-size="11.5" font-weight="600" fill="var(--ink-2)">04 Optimisation</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--muted)">5 nb</text></g>
+      <g transform="translate(0, 184)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--g3)" /><text x="15" y="0" font-size="11.5" font-weight="600" fill="var(--ink-2)">03 ML</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--muted)">2 nb</text></g>
+      <g transform="translate(0, 220)"><rect x="0" y="-8" width="8" height="8" rx="2" fill="var(--g4)" /><text x="15" y="0" font-size="11.5" font-weight="600" fill="var(--ink-2)">02 Statistics</text><text x="216" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--muted)">2 nb</text></g>
+
+      <line x1="0" y1="248" x2="216" y2="248" stroke="var(--rule)" />
+      <text x="0" y="266" class="mono" font-size="8.5" fill="var(--muted)">sqrt-scaled sweep</text>
+      <text x="216" y="266" class="mono" font-size="8.5" text-anchor="end" fill="var(--muted)">max 270°</text>
+    </g>
+  </g>
+
+  <line x1="600" y1="74" x2="600" y2="390" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Right Half: Static Curriculum & Stack Ledgers -->
+  <g transform="translate(628, 86)">
+    <text x="0" y="12" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.08em" fill="var(--accent)">CURRICULUM</text>
+    <line x1="0" y1="22" x2="254" y2="22" stroke="var(--rule)" stroke-width="1" />
+
+    <text x="0" y="54" font-size="12.5" font-weight="700" fill="var(--ink)">Notebooks</text>
+    <text x="254" y="54" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">82 .ipynb</text>
+    <line x1="0" y1="68" x2="254" y2="68" stroke="var(--track)" />
+
+    <text x="0" y="96" font-size="12.5" font-weight="700" fill="var(--ink)">Scripts</text>
+    <text x="254" y="96" class="mono" font-size="10" text-anchor="end" fill="var(--ink-2)">31 .py</text>
+    <line x1="0" y1="110" x2="254" y2="110" stroke="var(--track)" />
+
+    <text x="0" y="138" font-size="12.5" font-weight="700" fill="var(--ink)">Core</text>
+    <text x="254" y="138" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">Python &amp; SQLite</text>
+    <line x1="0" y1="152" x2="254" y2="152" stroke="var(--track)" />
+
+    <text x="0" y="180" font-size="12.5" font-weight="700" fill="var(--ink)">Pillars</text>
+    <text x="254" y="180" class="mono" font-size="10" text-anchor="end" fill="var(--ink-2)">6 (00 to 05)</text>
+    <line x1="0" y1="194" x2="254" y2="194" stroke="var(--track)" />
+
+    <text x="0" y="222" font-size="12.5" font-weight="700" fill="var(--ink)">Guides</text>
+    <text x="254" y="222" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">EN · ID</text>
+    <line x1="0" y1="236" x2="254" y2="236" stroke="var(--track)" />
+
+    <text x="0" y="264" font-size="12.5" font-weight="700" fill="var(--ink)">License</text>
+    <text x="254" y="264" class="mono" font-size="10" text-anchor="end" fill="var(--muted)">MIT</text>
+  </g>
+
+  <g transform="translate(914, 86)">
+    <text x="0" y="12" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.08em" fill="var(--ink-2)">STACK</text>
+    <line x1="0" y1="22" x2="260" y2="22" stroke="var(--rule)" stroke-width="1" />
+
+    <text x="0" y="54" font-size="12.5" font-weight="700" fill="var(--ink)">Runtime</text>
+    <text x="260" y="54" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">Google Colab</text>
+    <line x1="0" y1="68" x2="260" y2="68" stroke="var(--track)" />
+
+    <text x="0" y="96" font-size="12.5" font-weight="700" fill="var(--ink)">Python</text>
+    <text x="260" y="96" class="mono" font-size="10" text-anchor="end" fill="var(--ink-2)">3.10+</text>
+    <line x1="0" y1="110" x2="260" y2="110" stroke="var(--track)" />
+
+    <text x="0" y="138" font-size="12.5" font-weight="700" fill="var(--ink)">Data</text>
+    <text x="260" y="138" class="mono" font-size="10" text-anchor="end" fill="var(--ink-2)">pandas · SQL</text>
+    <line x1="0" y1="152" x2="260" y2="152" stroke="var(--track)" />
+
+    <text x="0" y="180" font-size="12.5" font-weight="700" fill="var(--ink)">Solvers</text>
+    <text x="260" y="180" class="mono" font-size="10" text-anchor="end" fill="var(--muted)">PuLP · OR-Tools</text>
+    <line x1="0" y1="194" x2="260" y2="194" stroke="var(--track)" />
+
+    <text x="0" y="222" font-size="12.5" font-weight="700" fill="var(--ink)">Agents</text>
+    <text x="260" y="222" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">LangGraph · RAG</text>
+    <line x1="0" y1="236" x2="260" y2="236" stroke="var(--track)" />
+
+    <text x="0" y="264" font-size="12.5" font-weight="700" fill="var(--ink)">Serve</text>
+    <text x="260" y="264" class="mono" font-size="10" text-anchor="end" fill="var(--muted)">FastAPI · SHAP</text>
+  </g>
+</svg>

@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="sc-title sc-desc">
+  <title id="sc-title">Curriculum Chronicle Concentric C-Curve</title>
+  <desc id="sc-desc">12 ordered Convergence Cookbook tracks mapped across 6 pillars (00 to 05) with sqrt-scaled vertical bars, concentric C-curve tracks, and right-gutter index ledger.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sc-bar {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: sc-bar 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .sc-draw {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: sc-draw 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .sc-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sc-pulse 4.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes sc-bar {
+      0% { transform: scaleY(0.08); opacity: 0.35; }
+      20%, 78% { transform: scaleY(1); opacity: 1; }
+      94%, 100% { transform: scaleY(0.08); opacity: 0.35; }
+    }
+    @keyframes sc-draw {
+      0% { stroke-dashoffset: 100; opacity: 0.3; }
+      24%, 78% { stroke-dashoffset: 0; opacity: 1; }
+      94%, 100% { stroke-dashoffset: 100; opacity: 0.3; }
+    }
+    @keyframes sc-pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.38); opacity: 0.4; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sc-bar, .sc-draw, .sc-pulse {
+        animation: none !important;
+        stroke-dashoffset: 0 !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+
+  <!-- Upper-Left: sqrt-scaled bar chart aligned into 12 parallel track origins -->
+  <text x="48" y="34" font-size="13" font-weight="700" fill="var(--ink)">Depth by Module</text>
+  <text x="48" y="50" class="mono" font-size="9" fill="var(--muted)">sqrt scale · 12 flagship tracks</text>
+  <line x1="48" y1="158" x2="294" y2="158" stroke="var(--rule)" stroke-width="1" />
+
+  <g>
+    <rect class="sc-bar" x="62" y="102" width="12" height="56" rx="1" fill="var(--g3)" />
+    <rect class="sc-bar" x="82" y="66" width="12" height="92" rx="1" fill="var(--g1)" />
+    <rect class="sc-bar" x="102" y="88" width="12" height="70" rx="1" fill="var(--g2)" />
+    <rect class="sc-bar" x="122" y="76" width="12" height="82" rx="1" fill="var(--g1)" />
+    <rect class="sc-bar" x="142" y="106" width="12" height="52" rx="1" fill="var(--g3)" />
+    <rect class="sc-bar" x="162" y="92" width="12" height="66" rx="1" fill="var(--g2)" />
+    <rect class="sc-bar" x="182" y="98" width="12" height="60" rx="1" fill="var(--g2)" />
+    <rect class="sc-bar" x="202" y="78" width="12" height="80" rx="1" fill="var(--g1)" />
+    <rect class="sc-bar" x="222" y="86" width="12" height="72" rx="1" fill="var(--g1)" />
+    <rect class="sc-bar" x="242" y="96" width="12" height="62" rx="1" fill="var(--g2)" />
+    <rect class="sc-bar" x="262" y="62" width="12" height="96" rx="1" fill="var(--accent)" />
+    <rect class="sc-bar" x="282" y="84" width="12" height="74" rx="1" fill="var(--g2)" />
+  </g>
+  <!-- Domain color strip beneath bars -->
+  <rect x="62" y="162" width="52" height="4" rx="1" fill="var(--g3)" />
+  <rect x="122" y="162" width="32" height="4" rx="1" fill="var(--g2)" />
+  <rect x="162" y="162" width="72" height="4" rx="1" fill="var(--g1)" />
+  <rect x="242" y="162" width="12" height="4" rx="1" fill="var(--g2)" />
+  <rect x="262" y="162" width="32" height="4" rx="1" fill="var(--accent)" />
+
+  <!-- Upper-Right: Editorial Masthead + 5 Domain Sigils -->
+  <text x="360" y="40" font-size="24" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">CURRICULUM CHRONICLE</text>
+  <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni">
+    <text x="1164" y="40" class="mono" font-size="10" text-anchor="end" fill="var(--accent)">Agentic-AI-Masterclass</text>
+  </a>
+  <line x1="360" y1="54" x2="1164" y2="54" stroke="var(--rule)" stroke-width="1" />
+  <text x="360" y="76" font-size="12" fill="var(--muted)">Filled dots mark core gating chapters · Hollow dots mark supporting tracks · Zero-crossing concentric loop.</text>
+
+  <!-- 5 circular geometric domain sigil medallions -->
+  <g transform="translate(384, 118)">
+    <circle r="19" fill="var(--sigil-bg)" stroke="var(--g3)" stroke-width="1.2" />
+    <rect x="-6" y="-6" width="12" height="12" rx="2" fill="none" stroke="var(--ink-2)" stroke-width="1.4" />
+    <text y="34" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">00 DSA</text>
+  </g>
+  <g transform="translate(476, 118)">
+    <circle r="19" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2" />
+    <circle r="5" fill="none" stroke="var(--ink-2)" stroke-width="1.4" />
+    <line x1="3.5" y1="3.5" x2="8" y2="8" stroke="var(--ink-2)" stroke-width="1.4" />
+    <text y="34" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">01 Data</text>
+  </g>
+  <g transform="translate(568, 118)">
+    <circle r="19" fill="var(--sigil-bg)" stroke="var(--g1)" stroke-width="1.2" />
+    <polygon points="0,-7 6,5 -6,5" fill="none" stroke="var(--ink-2)" stroke-width="1.4" />
+    <text y="34" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">02-03 ML</text>
+  </g>
+  <g transform="translate(660, 118)">
+    <circle r="19" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2" />
+    <path d="M-7 3 L0 -6 L7 3 Z" fill="none" stroke="var(--ink-2)" stroke-width="1.4" />
+    <text y="34" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">04 Opt</text>
+  </g>
+  <g transform="translate(752, 118)">
+    <circle r="19" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.4" />
+    <circle r="4" fill="var(--accent)" />
+    <text y="34" class="mono" font-size="8.5" font-weight="700" text-anchor="middle" fill="var(--accent)">05 Agents</text>
+  </g>
+
+  <!-- Main Body: 12 exact concentric parallel C-curve tracks -->
+  <!-- Shared geometry: straight down from y=170 to y=300, right-curving arc to top horizontal, then curving to right-gutter tips -->
+  <g fill="none" stroke-linecap="round">
+    <path class="sc-draw" pathLength="100" d="M68 172 L68 370 A204 204 0 0 0 272 574 L650 574" stroke="var(--g4)" stroke-width="2" />
+    <path class="sc-draw" pathLength="100" d="M88 172 L88 370 A184 184 0 0 0 272 554 L650 554" stroke="var(--g2)" stroke-width="3.2" />
+    <path class="sc-draw" pathLength="100" d="M108 172 L108 370 A164 164 0 0 0 272 534 L650 534" stroke="var(--g3)" stroke-width="2.4" />
+    <path class="sc-draw" pathLength="100" d="M128 172 L128 370 A144 144 0 0 0 272 514 L650 514" stroke="var(--g1)" stroke-width="3" />
+    <path class="sc-draw" pathLength="100" d="M148 172 L148 370 A124 124 0 0 0 272 494 L650 494" stroke="var(--g4)" stroke-width="2" />
+    <path class="sc-draw" pathLength="100" d="M168 172 L168 370 A104 104 0 0 0 272 474 L650 474" stroke="var(--g2)" stroke-width="2.6" />
+    <path class="sc-draw" pathLength="100" d="M188 172 L188 370 A84 84 0 0 0 272 454 L650 454" stroke="var(--g3)" stroke-width="2.2" />
+    <path class="sc-draw" pathLength="100" d="M208 172 L208 370 A64 64 0 0 0 272 434 L650 434" stroke="var(--g1)" stroke-width="2.8" />
+    <path class="sc-draw" pathLength="100" d="M228 172 L228 370 A44 44 0 0 0 272 414 L650 414" stroke="var(--g1)" stroke-width="2.8" />
+    <path class="sc-draw" pathLength="100" d="M248 172 L248 370 A24 24 0 0 0 272 394 L650 394" stroke="var(--g2)" stroke-width="2.4" />
+    <!-- Flagship Python & SQLite core track highlighted in Royal Blue -->
+    <path class="sc-draw" pathLength="100" d="M268 172 L268 358 A16 16 0 0 0 284 374 L650 374" stroke="var(--accent)" stroke-width="4.2" />
+    <path class="sc-draw" pathLength="100" d="M288 172 L288 338 A16 16 0 0 0 304 354 L650 354" stroke="var(--g2)" stroke-width="2.6" />
+  </g>
+
+  <!-- Flagship vertical callout pocket inside C-curve -->
+  <g transform="translate(390, 224)">
+    <line x1="0" y1="150" x2="0" y2="54" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="3 3" />
+    <circle class="sc-pulse" cx="0" cy="150" r="5" fill="var(--accent)" />
+    <rect x="-12" y="0" width="234" height="58" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.1" />
+    <text x="4" y="21" class="mono" font-size="9" font-weight="700" fill="var(--accent)">CORE · 6 PILLARS</text>
+    <text x="4" y="38" font-size="13" font-weight="700" fill="var(--ink)">Python &amp; SQLite Loop</text>
+    <text x="4" y="51" class="mono" font-size="8.5" fill="var(--muted)">DSA to Agents · 82 Notebooks</text>
+  </g>
+
+  <!-- Right Gutter: 12-row module ledger aligned with end tips -->
+  <line x1="664" y1="172" x2="1164" y2="172" stroke="var(--rule)" stroke-width="1" />
+  <text x="684" y="190" class="mono" font-size="8.5" letter-spacing="0.06em" fill="var(--muted)">TRACK</text>
+  <text x="1164" y="190" class="mono" font-size="8.5" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">ARTIFACT</text>
+
+  <g class="mono" font-size="9.5">
+    <circle cx="650" cy="354" r="4" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.5" />
+    <text x="684" y="216" fill="var(--ink-2)">00 · DSA Foundations</text>
+    <text x="1164" y="216" text-anchor="end" fill="var(--muted)">20 nb</text>
+
+    <circle cx="650" cy="374" r="5" fill="var(--accent)" />
+    <text x="684" y="246" fill="var(--ink)">01 · Data Eng &amp; SQLite</text>
+    <text x="1164" y="246" text-anchor="end" fill="var(--ink-2)">7 nb</text>
+
+    <circle cx="650" cy="394" r="4" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.5" />
+    <text x="684" y="276" fill="var(--ink-2)">02 · Statistics &amp; A/B</text>
+    <text x="1164" y="276" text-anchor="end" fill="var(--muted)">2 nb</text>
+
+    <circle cx="650" cy="414" r="4.5" fill="var(--g1)" />
+    <text x="684" y="306" fill="var(--ink)">03 · Machine Learning</text>
+    <text x="1164" y="306" text-anchor="end" fill="var(--ink-2)">2 nb</text>
+
+    <circle cx="650" cy="434" r="4.5" fill="var(--g1)" />
+    <text x="684" y="336" fill="var(--ink-2)">04 · Optimisation (LP/VRP)</text>
+    <text x="1164" y="336" text-anchor="end" fill="var(--muted)">5 nb</text>
+
+    <circle cx="650" cy="454" r="4" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    <text x="684" y="366" fill="var(--ink-2)">05 · Handbook Ch. 01-04</text>
+    <text x="1164" y="366" text-anchor="end" fill="var(--muted)">RAG &amp; Eval</text>
+
+    <circle cx="650" cy="474" r="4" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.5" />
+    <text x="684" y="396" fill="var(--ink)">05 · Ch. 05-08 Agents</text>
+    <text x="1164" y="396" text-anchor="end" fill="var(--ink-2)">LangGraph</text>
+
+    <circle cx="650" cy="494" r="4" fill="var(--node-bg)" stroke="var(--g4)" stroke-width="1.5" />
+    <text x="684" y="426" fill="var(--ink)">05 · Ch. 09 HITL Gates</text>
+    <text x="1164" y="426" text-anchor="end" fill="var(--ink-2)">Interrupts</text>
+
+    <circle cx="650" cy="514" r="4.5" fill="var(--g1)" />
+    <text x="684" y="456" fill="var(--ink-2)">05 · Ch. 10-14 Prod &amp; SHAP</text>
+    <text x="1164" y="456" text-anchor="end" fill="var(--muted)">FastAPI</text>
+
+    <circle cx="650" cy="534" r="4" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    <text x="684" y="486" fill="var(--ink-2)">05 · Early Detection</text>
+    <text x="1164" y="486" text-anchor="end" fill="var(--muted)">8 nb · RUL</text>
+
+    <circle cx="650" cy="554" r="4.5" fill="var(--g2)" />
+    <text x="684" y="516" font-weight="700" fill="var(--accent)">05 · RAG Workshop &amp; AutoML</text>
+    <text x="1164" y="516" text-anchor="end" fill="var(--accent)">3 nb · LoRA</text>
+
+    <circle cx="650" cy="574" r="4" fill="var(--node-bg)" stroke="var(--g4)" stroke-width="1.5" />
+    <text x="684" y="546" fill="var(--ink-2)">05 · Health AI Prediction</text>
+    <text x="1164" y="546" text-anchor="end" fill="var(--muted)">3 nb</text>
+  </g>
+</svg>

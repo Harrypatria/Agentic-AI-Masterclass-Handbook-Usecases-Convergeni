@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="rt-title rt-desc">
+  <title id="rt-title">Pillar 5 Chapter Cadence</title>
+  <desc id="rt-desc">18 vertical bars spanning Pillar 5 Handbook chapters 01-16 plus 31 standalone Python scripts and 46 executed Jupyter notebooks.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .rt-bar {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: rt-rise 11s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes rt-rise {
+      0% { transform: scaleY(0.06); opacity: 0.3; }
+      22%, 78% { transform: scaleY(1); opacity: 1; }
+      94%, 100% { transform: scaleY(0.06); opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rt-bar {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">PILLAR 5 CHAPTER CADENCE</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">CH. 01-16 · 31 .PY · 46 .IPYNB</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <line x1="26" y1="226" x2="1174" y2="226" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- 18 vertical bars spanning Ch 01..16 + .py + .ipynb -->
+  <g>
+    <rect class="rt-bar" x="40" y="156" width="38" height="70" rx="2" fill="var(--g3)" />
+    <rect class="rt-bar" x="102" y="100" width="38" height="126" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="164" y="128" width="38" height="98" rx="2" fill="var(--accent)" fill-opacity="0.72" />
+    <rect class="rt-bar" x="226" y="106" width="38" height="120" rx="2" fill="var(--accent)" fill-opacity="0.86" />
+    <rect class="rt-bar" x="288" y="152" width="38" height="74" rx="2" fill="var(--g3)" />
+    <rect class="rt-bar" x="350" y="132" width="38" height="94" rx="2" fill="var(--g2)" />
+    <rect class="rt-bar" x="412" y="142" width="38" height="84" rx="2" fill="var(--g2)" />
+    <rect class="rt-bar" x="474" y="112" width="38" height="114" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="536" y="118" width="38" height="108" rx="2" fill="var(--accent)" fill-opacity="0.8" />
+    <rect class="rt-bar" x="598" y="138" width="38" height="88" rx="2" fill="var(--g2)" />
+    <rect class="rt-bar" x="660" y="126" width="38" height="100" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="722" y="116" width="38" height="110" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="784" y="122" width="38" height="104" rx="2" fill="var(--accent)" fill-opacity="0.75" />
+    <rect class="rt-bar" x="846" y="82" width="38" height="144" rx="2" fill="var(--accent)" />
+    <rect class="rt-bar" x="908" y="114" width="38" height="112" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="970" y="108" width="38" height="118" rx="2" fill="var(--g1)" />
+    <rect class="rt-bar" x="1044" y="96" width="38" height="130" rx="2" fill="var(--g2)" />
+    <rect class="rt-bar" x="1106" y="96" width="38" height="130" rx="2" fill="var(--accent)" fill-opacity="0.65" />
+  </g>
+
+  <text x="865" y="74" class="mono" font-size="8.5" font-weight="700" text-anchor="middle" fill="var(--accent)">SHAP + OPS</text>
+
+  <g class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">
+    <text x="59" y="246">01</text><text x="121" y="246">02</text><text x="183" y="246">03</text><text x="245" y="246">04</text>
+    <text x="307" y="246">05</text><text x="369" y="246">06</text><text x="431" y="246">07</text><text x="493" y="246">08</text>
+    <text x="555" y="246">09</text><text x="617" y="246">10</text><text x="679" y="246">11</text><text x="741" y="246">12</text>
+    <text x="803" y="246">13</text><text x="865" y="246" fill="var(--accent)" font-weight="700">14</text><text x="927" y="246">15</text><text x="989" y="246">16</text>
+    <text x="1063" y="246" fill="var(--ink-2)">.py</text><text x="1125" y="246" fill="var(--accent)">.ipynb</text>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426" role="img" aria-labelledby="wa-title wa-desc">
+  <title id="wa-title">Pillar to Production Spine</title>
+  <desc id="wa-desc">8-track evidence spine mapping Pillars 00-05 paired with 6 production readiness bars.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .wa-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: wa-grow 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .wa-draw {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: wa-draw 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes wa-grow {
+      0% { transform: scaleX(0.06); }
+      22%, 78% { transform: scaleX(1); }
+      94%, 100% { transform: scaleX(0.06); }
+    }
+    @keyframes wa-draw {
+      0% { stroke-dashoffset: 100; }
+      22%, 78% { stroke-dashoffset: 0; }
+      94%, 100% { stroke-dashoffset: 100; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wa-bar, .wa-draw {
+        animation: none !important;
+        stroke-dashoffset: 0 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">PILLAR-TO-PRODUCTION SPINE</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">6 PILLARS (00 TO 05) · 82 NOTEBOOKS</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Left: 8-track evidence spine -->
+  <line x1="250" y1="78" x2="250" y2="394" stroke="var(--rule)" stroke-width="1.5" />
+  <g class="mono" font-size="9.5">
+    <text x="234" y="98" text-anchor="end" fill="var(--ink-2)">00 · DSA Foundations</text><circle cx="250" cy="94" r="5" fill="var(--g3)" /><path class="wa-draw" pathLength="100" d="M256 94 L334 94" stroke="var(--g3)" /><text x="344" y="98" fill="var(--muted)">20 notebooks · Trees &amp; Graphs</text>
+    <text x="234" y="138" text-anchor="end" fill="var(--ink)">01 · Data Engineering</text><circle cx="250" cy="134" r="5" fill="var(--accent)" /><path class="wa-draw" pathLength="100" d="M256 134 L334 134" stroke="var(--accent)" /><text x="344" y="138" fill="var(--ink-2)">7 nb · 3NF SQLite &amp; Plotly</text>
+    <text x="234" y="178" text-anchor="end" fill="var(--ink-2)">02 · Statistics</text><circle cx="250" cy="174" r="5" fill="var(--g2)" /><path class="wa-draw" pathLength="100" d="M256 174 L334 174" stroke="var(--g2)" /><text x="344" y="178" fill="var(--muted)">2 nb · Hypothesis &amp; A/B</text>
+    <text x="234" y="218" text-anchor="end" fill="var(--ink-2)">03 · Machine Learning</text><circle cx="250" cy="214" r="5" fill="var(--g3)" /><path class="wa-draw" pathLength="100" d="M256 214 L334 214" stroke="var(--g3)" /><text x="344" y="218" fill="var(--muted)">2 nb · SQL features &amp; logs</text>
+    <text x="234" y="258" text-anchor="end" fill="var(--ink)">04 · Optimisation</text><circle cx="250" cy="254" r="5" fill="var(--g1)" /><path class="wa-draw" pathLength="100" d="M256 254 L334 254" stroke="var(--g1)" /><text x="344" y="258" fill="var(--ink-2)">5 nb · PuLP &amp; OR-Tools VRP</text>
+    <text x="234" y="298" text-anchor="end" fill="var(--accent)" font-weight="700">05 · Core Handbook</text><circle cx="250" cy="294" r="6" fill="var(--accent)" /><path class="wa-draw" pathLength="100" d="M256 294 L334 294" stroke="var(--accent)" /><text x="344" y="298" fill="var(--accent)">Ch. 01-16 · RAG &amp; HITL</text>
+    <text x="234" y="338" text-anchor="end" fill="var(--ink-2)">05 · Early Detection</text><circle cx="250" cy="334" r="5" fill="var(--g2)" /><path class="wa-draw" pathLength="100" d="M256 334 L334 334" stroke="var(--g2)" /><text x="344" y="338" fill="var(--muted)">8 nb · ReactorGuard &amp; RUL</text>
+    <text x="234" y="378" text-anchor="end" fill="var(--accent)" font-weight="700">05 · RAG &amp; Health AI</text><circle cx="250" cy="374" r="6" fill="var(--accent)" /><path class="wa-draw" pathLength="100" d="M256 374 L334 374" stroke="var(--accent)" /><text x="344" y="378" fill="var(--ink-2)">6 nb · LoRA, AutoML, Health</text>
+  </g>
+
+  <line x1="610" y1="74" x2="610" y2="394" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Right: 6 assurance distribution bars -->
+  <g transform="translate(646, 86)">
+    <text x="0" y="10" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">PRODUCTION READINESS LAYERS</text>
+
+    <g transform="translate(0, 38)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Python &amp; SQLite Local Execution</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--accent)">82 .ipynb</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="520" height="12" rx="2" fill="var(--accent)" />
+    </g>
+    <g transform="translate(0, 88)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Retrieval &amp; Evaluation Coverage</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--ink-2)">Ch. 03-04</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="420" height="12" rx="2" fill="var(--accent)" fill-opacity="0.78" />
+    </g>
+    <g transform="translate(0, 138)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Agent Orchestration (Code &amp; n8n)</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--ink-2)">Ch. 06-08</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="460" height="12" rx="2" fill="var(--g1)" />
+    </g>
+    <g transform="translate(0, 188)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Human-in-the-Loop &amp; Observability</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--accent)">Ch. 09</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="390" height="12" rx="2" fill="var(--accent)" fill-opacity="0.62" />
+    </g>
+    <g transform="translate(0, 238)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Security, Cost &amp; CI/CD Guardrails</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--ink-2)">Ch. 13</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="360" height="12" rx="2" fill="var(--g2)" />
+    </g>
+    <g transform="translate(0, 288)">
+      <text x="0" y="0" class="mono" font-size="9" fill="var(--muted)">Applied Use Cases (Early Detect · RAG · Health)</text>
+      <text x="520" y="0" class="mono" font-size="9" text-anchor="end" fill="var(--accent)">Ch. 14-16</text>
+      <rect x="0" y="10" width="520" height="12" rx="2" fill="var(--track)" />
+      <rect class="wa-bar" x="0" y="10" width="490" height="12" rx="2" fill="var(--accent)" />
+    </g>
+  </g>
+</svg>

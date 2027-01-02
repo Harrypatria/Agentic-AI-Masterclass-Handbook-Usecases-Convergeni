@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" width="1200" height="664" role="img" aria-labelledby="cj-title cj-desc">
+  <title id="cj-title">Plain Prompt vs. 6-Pillar Cookbook Workflow</title>
+  <desc id="cj-desc">Side-by-side comparison of an unguided plain prompt against the structured 6-pillar (00-05) Python and SQLite workflow with audit tables and bars.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .cj-cursor {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cj-blink 1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .cj-step {
+      animation: cj-reveal 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .cj-d1 { animation-delay: 0s; }
+    .cj-d2 { animation-delay: 0.4s; }
+    .cj-d3 { animation-delay: 0.8s; }
+    .cj-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: cj-grow 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .cj-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cj-pulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes cj-blink {
+      0%, 48% { opacity: 1; transform: scaleY(1); }
+      50%, 100% { opacity: 0.15; transform: scaleY(0.85); }
+    }
+    @keyframes cj-reveal {
+      0% { opacity: 0.25; transform: translateY(6px); }
+      18%, 80% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0.25; transform: translateY(6px); }
+    }
+    @keyframes cj-grow {
+      0% { transform: scaleX(0.06); }
+      22%, 80% { transform: scaleX(1); }
+      94%, 100% { transform: scaleX(0.06); }
+    }
+    @keyframes cj-pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.38); opacity: 0.4; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cj-cursor, .cj-step, .cj-bar, .cj-pulse {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .cj-cursor { opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Header -->
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">6-PILLAR WORKFLOW · PYTHON &amp; SQLITE</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">PLAIN VS. COOKBOOK · TABLE &amp; GRAPH</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Column headers -->
+  <text x="26" y="80" class="mono" font-size="10" font-weight="700" letter-spacing="0.08em" fill="var(--muted)">PLAIN PROMPT · UNGUIDED</text>
+  <text x="620" y="80" class="mono" font-size="10" font-weight="700" letter-spacing="0.08em" fill="var(--accent)">WITH COOKBOOK · PILLARS 00 TO 05</text>
+  <line x1="594" y1="68" x2="594" y2="592" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- LEFT COLUMN: Plain Prompt -->
+  <g transform="translate(26, 98)">
+    <!-- Prompt bubble -->
+    <g class="cj-step cj-d1">
+      <rect width="540" height="58" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" />
+      <text x="16" y="21" class="mono" font-size="8.5" fill="var(--muted)">USER PROMPT</text>
+      <text x="16" y="42" font-size="13" font-weight="600" fill="var(--ink)">"Flag demand spike and suggest an operational action."</text>
+      <rect class="cj-cursor" x="424" y="30" width="6" height="14" rx="1" fill="var(--muted)" />
+    </g>
+
+    <!-- Naive response card -->
+    <g transform="translate(0, 74)"><g class="cj-step cj-d2">
+      <rect width="540" height="94" rx="6" fill="none" stroke="var(--rule)" stroke-dasharray="4 3" />
+      <text x="16" y="22" class="mono" font-size="8.5" fill="var(--muted)">SINGLE TURN · NO RAG · NO GATE</text>
+      <text x="16" y="46" font-size="13" font-weight="600" fill="var(--ink-2)">"Demand looks high. Check inventory."</text>
+      <text x="16" y="68" class="mono" font-size="9" fill="var(--muted)">Missing: citations · eval · approval</text>
+      <text x="16" y="83" class="mono" font-size="9" fill="var(--muted)">Static text. No owner or trace.</text>
+    </g></g>
+
+    <!-- Mini audit table (Plain) -->
+    <g transform="translate(0, 186)"><g class="cj-step cj-d2">
+      <text x="0" y="12" class="mono" font-size="9" font-weight="700" letter-spacing="0.06em" fill="var(--muted)">TABLE · UNCHECKED CHECKPOINTS</text>
+      <rect x="0" y="20" width="540" height="142" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" />
+      <line x1="0" y1="50" x2="540" y2="50" stroke="var(--rule)" />
+      <line x1="0" y1="88" x2="540" y2="88" stroke="var(--track)" />
+      <line x1="0" y1="126" x2="540" y2="126" stroke="var(--track)" />
+      <text x="14" y="39" class="mono" font-size="8.5" fill="var(--muted)">STAGE</text>
+      <text x="170" y="39" class="mono" font-size="8.5" fill="var(--muted)">STATUS</text>
+      <text x="320" y="39" class="mono" font-size="8.5" fill="var(--muted)">RISK</text>
+
+      <text x="14" y="73" class="mono" font-size="9.5" fill="var(--ink-2)">RAG Sources</text>
+      <text x="170" y="73" class="mono" font-size="9.5" fill="var(--muted)">Skipped</text>
+      <text x="320" y="73" class="mono" font-size="9.5" fill="var(--muted)">Unverified SOP claims</text>
+
+      <text x="14" y="111" class="mono" font-size="9.5" fill="var(--ink-2)">HITL Gate</text>
+      <text x="170" y="111" class="mono" font-size="9.5" fill="var(--muted)">Absent</text>
+      <text x="320" y="111" class="mono" font-size="9.5" fill="var(--muted)">Unchecked side effects</text>
+
+      <text x="14" y="148" class="mono" font-size="9.5" fill="var(--ink-2)">SQLite Memory</text>
+      <text x="170" y="148" class="mono" font-size="9.5" fill="var(--muted)">None</text>
+      <text x="320" y="148" class="mono" font-size="9.5" fill="var(--muted)">Prediction only</text>
+    </g></g>
+
+    <!-- Plain coverage bar graph -->
+    <g transform="translate(0, 366)"><g class="cj-step cj-d3">
+      <text x="0" y="12" class="mono" font-size="9" font-weight="700" letter-spacing="0.06em" fill="var(--muted)">GRAPH · CHECKPOINT COVERAGE (PLAIN)</text>
+      <rect x="0" y="24" width="540" height="104" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" />
+      <text x="16" y="48" class="mono" font-size="9" fill="var(--muted)">Prompt</text>
+      <rect x="110" y="39" width="380" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="110" y="39" width="90" height="10" rx="2" fill="var(--g3)" />
+
+      <text x="16" y="74" class="mono" font-size="9" fill="var(--muted)">Retrieval</text>
+      <rect x="110" y="65" width="380" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="110" y="65" width="18" height="10" rx="2" fill="var(--g4)" />
+
+      <text x="16" y="100" class="mono" font-size="9" fill="var(--muted)">HITL / Loop</text>
+      <rect x="110" y="91" width="380" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="110" y="91" width="12" height="10" rx="2" fill="var(--g4)" />
+    </g></g>
+  </g>
+
+  <!-- RIGHT COLUMN: Structured Handbook Pattern -->
+  <g transform="translate(620, 98)">
+    <!-- Trace steps -->
+    <g class="cj-step cj-d1">
+      <rect width="554" height="58" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2" />
+      <circle class="cj-pulse" cx="22" cy="29" r="4" fill="var(--accent)" />
+      <text x="36" y="21" class="mono" font-size="8.5" font-weight="700" fill="var(--accent)">CH. 02-04 · PROMPT &amp; RAGAS EVAL</text>
+      <text x="36" y="42" font-size="12.5" font-weight="600" fill="var(--ink)">SOP chunks cited and scored first.</text>
+    </g>
+
+    <g transform="translate(0, 74)"><g class="cj-step cj-d2">
+      <rect width="554" height="94" rx="6" fill="var(--node-bg)" stroke="var(--accent)" stroke-width="1.2" />
+      <text x="16" y="22" class="mono" font-size="8.5" font-weight="700" fill="var(--accent)">CH. 08-09 &amp; 13 · GRAPH + HITL</text>
+      <text x="16" y="46" font-size="12.5" font-weight="600" fill="var(--ink)">Trigger -&gt; Diagnose -&gt; Sign-off gate.</text>
+      <text x="16" y="68" class="mono" font-size="9" fill="var(--ink-2)">FastAPI · .env secrets · cost cap · trace</text>
+      <text x="16" y="83" class="mono" font-size="9" fill="var(--accent)">Memory saved back to SQLite after gate.</text>
+    </g></g>
+
+    <!-- Verified audit table -->
+    <g transform="translate(0, 186)"><g class="cj-step cj-d2">
+      <text x="0" y="12" class="mono" font-size="9" font-weight="700" letter-spacing="0.06em" fill="var(--accent)">TABLE · VERIFIED HANDBOOK CHECKPOINTS</text>
+      <rect x="0" y="20" width="554" height="142" rx="6" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-opacity="0.45" />
+      <line x1="0" y1="50" x2="554" y2="50" stroke="var(--rule)" />
+      <line x1="0" y1="88" x2="554" y2="88" stroke="var(--track)" />
+      <line x1="0" y1="126" x2="554" y2="126" stroke="var(--track)" />
+      <text x="14" y="39" class="mono" font-size="8.5" fill="var(--muted)">STAGE</text>
+      <text x="170" y="39" class="mono" font-size="8.5" fill="var(--muted)">CHAPTER</text>
+      <text x="310" y="39" class="mono" font-size="8.5" fill="var(--muted)">OUTCOME</text>
+
+      <text x="14" y="73" class="mono" font-size="9.5" fill="var(--ink)">RAG Sources</text>
+      <text x="170" y="73" class="mono" font-size="9.5" fill="var(--accent)">Ch. 03-04</text>
+      <text x="310" y="73" class="mono" font-size="9.5" fill="var(--ink-2)">Grounded + RAGAS eval</text>
+
+      <text x="14" y="111" class="mono" font-size="9.5" fill="var(--ink)">HITL Gate</text>
+      <text x="170" y="111" class="mono" font-size="9.5" fill="var(--accent)">Ch. 09 &amp; 13</text>
+      <text x="310" y="111" class="mono" font-size="9.5" fill="var(--ink-2)">Paused for sign-off</text>
+
+      <text x="14" y="148" class="mono" font-size="9.5" fill="var(--ink)">SQLite Memory</text>
+      <text x="170" y="148" class="mono" font-size="9.5" fill="var(--accent)">P01 &amp; P05</text>
+      <text x="310" y="148" class="mono" font-size="9.5" fill="var(--ink-2)">Trigger -&gt; Diagnose -&gt; Act</text>
+    </g></g>
+
+    <!-- Structured coverage bar graph -->
+    <g transform="translate(0, 366)"><g class="cj-step cj-d3">
+      <text x="0" y="12" class="mono" font-size="9" font-weight="700" letter-spacing="0.06em" fill="var(--accent)">GRAPH · CHECKPOINT COVERAGE (HANDBOOK)</text>
+      <rect x="0" y="24" width="554" height="104" rx="6" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-opacity="0.45" />
+      <text x="16" y="48" class="mono" font-size="9" fill="var(--ink-2)">Prompt</text>
+      <rect x="116" y="39" width="396" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="116" y="39" width="368" height="10" rx="2" fill="var(--g1)" />
+
+      <text x="16" y="74" class="mono" font-size="9" fill="var(--ink-2)">Retrieval</text>
+      <rect x="116" y="65" width="396" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="116" y="65" width="380" height="10" rx="2" fill="var(--accent)" fill-opacity="0.82" />
+
+      <text x="16" y="100" class="mono" font-size="9" fill="var(--ink-2)">HITL / Loop</text>
+      <rect x="116" y="91" width="396" height="10" rx="2" fill="var(--track)" />
+      <rect class="cj-bar" x="116" y="91" width="396" height="10" rx="2" fill="var(--accent)" />
+    </g></g>
+  </g>
+
+  <!-- Bottom delta strip -->
+  <line x1="26" y1="612" x2="1174" y2="612" stroke="var(--rule)" stroke-width="1" />
+  <text x="26" y="638" class="mono" font-size="10" fill="var(--muted)">AD-HOC REPLY -&gt; GOVERNED WORKFLOW</text>
+  <text x="1174" y="638" class="mono" font-size="10" font-weight="700" text-anchor="end" fill="var(--accent)">00 DSA · 01 SQLITE · 02 STATS · 03 ML · 04 OPT · 05 AI</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="rm-title rm-desc">
+  <title id="rm-title">Autonomy vs. Oversight Matrix</title>
+  <desc id="rm-desc">2x2 quadrant scatter plotting 8 patterns across Pillars 00-05 by automation depth and operational governance.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .rm-beacon {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rm-pulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .rm-fade {
+      animation: rm-fade 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes rm-pulse {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.9); opacity: 0; }
+    }
+    @keyframes rm-fade {
+      0% { opacity: 0.3; }
+      20%, 80% { opacity: 1; }
+      94%, 100% { opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rm-beacon { animation: none !important; opacity: 0 !important; transform: none !important; }
+      .rm-fade { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">AUTONOMY VS. OVERSIGHT MATRIX</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">8 PATTERNS · 2X2 QUADRANTS</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Quadrant box (x=66..680, y=72..282) -->
+  <rect x="66" y="72" width="614" height="210" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" />
+  <rect x="373" y="72" width="307" height="105" rx="0" fill="var(--accent-soft)" />
+  <line x1="373" y1="72" x2="373" y2="282" stroke="var(--rule)" stroke-dasharray="4 3" />
+  <line x1="66" y1="177" x2="680" y2="177" stroke="var(--rule)" stroke-dasharray="4 3" />
+
+  <text x="80" y="92" class="mono" font-size="8.5" fill="var(--muted)">HIGH OVERSIGHT · ASSISTED</text>
+  <text x="666" y="92" class="mono" font-size="8.5" font-weight="700" text-anchor="end" fill="var(--accent)">PRODUCTION TARGET</text>
+  <text x="80" y="270" class="mono" font-size="8.5" fill="var(--muted)">MANUAL BASELINES</text>
+  <text x="666" y="270" class="mono" font-size="8.5" text-anchor="end" fill="var(--muted)">UNGUARDED AUTOMATION</text>
+
+  <!-- Axis labels -->
+  <text x="373" y="302" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">AUTOMATION DEPTH (00 DSA -&gt; 04 SOLVERS -&gt; 05 AGENTS)</text>
+  <g transform="translate(38, 177)">
+    <text transform="rotate(-90)" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">GOVERNANCE &amp; EVAL</text>
+  </g>
+
+  <!-- 8 plotted dots -->
+  <g class="rm-fade">
+    <circle cx="152" cy="222" r="5" fill="var(--g3)" /><text x="164" y="226" class="mono" font-size="8.5" fill="var(--muted)">00 DSA</text>
+    <circle cx="246" cy="146" r="5" fill="var(--g2)" /><text x="258" y="150" class="mono" font-size="8.5" fill="var(--ink-2)">01 SQLite</text>
+    <circle cx="312" cy="118" r="5.5" fill="var(--accent)" /><text x="228" y="114" class="mono" font-size="8.5" fill="var(--accent)">02-03 A/B &amp; ML</text>
+    <circle cx="436" cy="212" r="5" fill="var(--g3)" /><text x="448" y="216" class="mono" font-size="8.5" fill="var(--muted)">04 OR-Tools</text>
+    <circle cx="496" cy="236" r="5" fill="var(--g2)" /><text x="508" y="240" class="mono" font-size="8.5" fill="var(--muted)">Ch. 07 n8n</text>
+    <circle cx="468" cy="148" r="6" fill="var(--g1)" /><text x="480" y="152" class="mono" font-size="8.5" fill="var(--ink)">Ch. 08 LangGraph</text>
+    <circle cx="536" cy="108" r="6.5" fill="var(--accent)" /><text x="454" y="102" class="mono" font-size="8.5" font-weight="700" fill="var(--accent)">Ch. 09 HITL</text>
+    <g transform="translate(612, 122)">
+      <circle class="rm-beacon" r="7" fill="var(--accent)" />
+      <circle r="7" fill="var(--accent)" />
+    </g>
+    <text x="612" y="144" class="mono" font-size="9" font-weight="700" text-anchor="middle" fill="var(--accent)">Ch. 14 SHAP</text>
+  </g>
+
+  <!-- Right-side takeaway ledger -->
+  <g transform="translate(722, 82)">
+    <text x="0" y="12" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">KEY TAKEAWAYS</text>
+    <line x1="0" y1="22" x2="452" y2="22" stroke="var(--rule)" />
+
+    <text x="0" y="54" font-size="13" font-weight="700" fill="var(--ink)">01. Ground First</text>
+    <text x="0" y="72" class="mono" font-size="9" fill="var(--muted)">Ch. 03-04: scored RAG before acting.</text>
+
+    <text x="0" y="114" font-size="13" font-weight="700" fill="var(--ink)">02. Add Gates</text>
+    <text x="0" y="132" class="mono" font-size="9" fill="var(--muted)">Ch. 09 HITL &amp; Ch. 13 CI/CD audits.</text>
+
+    <text x="0" y="174" font-size="13" font-weight="700" fill="var(--accent)">03. Explain &amp; Ship</text>
+    <text x="0" y="192" class="mono" font-size="9" fill="var(--ink-2)">Ch. 12-14: FastAPI, SHAP &amp; ReactorGuard.</text>
+  </g>
+</svg>

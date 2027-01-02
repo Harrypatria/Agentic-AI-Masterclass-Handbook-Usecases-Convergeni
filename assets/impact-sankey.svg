@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 492" width="1200" height="492" role="img" aria-labelledby="is-title is-desc">
+  <title id="is-title">Architecture Ledger Sankey</title>
+  <desc id="is-desc">Modern 6-pillar (00-05) Architecture Ledger Sankey flowing through 3 execution engines to 4 outcomes with continuous filled Bezier ribbons, luminous filaments, and Python and SQLite memory return loop.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.12);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.14);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .is-rib { animation: is-rib-fade 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .is-fil { stroke-dasharray: 14 86; stroke-dashoffset: 100; animation: is-fil 6.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .is-d1 { animation-delay: 0s; }
+    .is-d2 { animation-delay: 0.75s; }
+    .is-d3 { animation-delay: 1.5s; }
+    .is-d4 { animation-delay: 2.25s; }
+    .is-ret { stroke-dasharray: 10 6; animation: is-ret 12s linear infinite; }
+    .is-card { animation: is-card-in 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .is-pulse { transform-box: fill-box; transform-origin: center; animation: is-pulse 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    @keyframes is-rib-fade { 0% { opacity: 0.28; } 18%, 82% { opacity: 1; } 95%, 100% { opacity: 0.28; } }
+    @keyframes is-fil { 0% { stroke-dashoffset: 100; opacity: 0; } 12% { opacity: 0.95; } 82% { opacity: 0.9; } 100% { stroke-dashoffset: -100; opacity: 0; } }
+    @keyframes is-ret { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -160; } }
+    @keyframes is-card-in { 0% { opacity: 0.45; } 16%, 82% { opacity: 1; } 95%, 100% { opacity: 0.45; } }
+    @keyframes is-pulse { 0%, 100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.45); opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) {
+      .is-rib, .is-card { animation: none !important; opacity: 1 !important; }
+      .is-fil, .is-ret { animation: none !important; opacity: 0 !important; }
+      .is-pulse { animation: none !important; transform: none !important; opacity: 0.85 !important; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="is-g-acc-hi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.30" />
+      <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="var(--accent-hi)" stop-opacity="0.42" />
+    </linearGradient>
+    <linearGradient id="is-g-acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="var(--accent-hi)" stop-opacity="0.26" />
+    </linearGradient>
+    <linearGradient id="is-g-bridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--g2)" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.42" />
+    </linearGradient>
+    <linearGradient id="is-g-mono" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--g2)" stop-opacity="0.20" />
+      <stop offset="50%" stop-color="var(--g3)" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="var(--g2)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="is-g-mono-soft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--g3)" stop-opacity="0.13" />
+      <stop offset="50%" stop-color="var(--g4)" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="var(--g3)" stop-opacity="0.13" />
+    </linearGradient>
+    <filter id="is-glow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  <text x="28" y="36" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">ARCHITECTURE LEDGER</text>
+  <text x="1172" y="36" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">6 PILLARS (00 TO 05) · 82 NOTEBOOKS · PYTHON &amp; SQLITE</text>
+  <line x1="28" y1="48" x2="1172" y2="48" stroke="var(--rule)" stroke-width="1" />
+
+  <text x="28" y="72" class="mono" font-size="9" font-weight="700" letter-spacing="0.08em" fill="var(--muted)">01 · 6 PILLARS</text>
+  <text x="600" y="72" class="mono" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="0.08em" fill="var(--muted)">02 · CORE ENGINES</text>
+  <text x="1172" y="72" class="mono" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.08em" fill="var(--muted)">03 · OUTCOMES</text>
+
+  <line x1="256" y1="84" x2="256" y2="438" stroke="var(--track)" stroke-width="1" />
+  <line x1="480" y1="84" x2="480" y2="438" stroke="var(--track)" stroke-width="1" />
+  <line x1="720" y1="84" x2="720" y2="438" stroke="var(--track)" stroke-width="1" />
+  <line x1="944" y1="84" x2="944" y2="438" stroke="var(--track)" stroke-width="1" />
+
+  <g class="is-rib">
+    <!-- 00 DSA (88..146, 20 nb) -> Python & SQLite (102..140) & Analytics (214..234) -->
+    <path d="M256 88 C368 88, 368 102, 480 102 L480 140 C368 140, 368 126, 256 126 Z" fill="url(#is-g-mono)" />
+    <path d="M256 126 C368 126, 368 214, 480 214 L480 234 C368 234, 368 146, 256 146 Z" fill="url(#is-g-mono-soft)" />
+
+    <!-- 01 Data Eng (158..208, 7 nb) -> Python & SQLite (140..176) & Analytics (234..248) -->
+    <path d="M256 158 C368 158, 368 140, 480 140 L480 176 C368 176, 368 194, 256 194 Z" fill="url(#is-g-acc)" />
+    <path d="M256 194 C368 194, 368 234, 480 234 L480 248 C368 248, 368 208, 256 208 Z" fill="url(#is-g-mono-soft)" />
+
+    <!-- 02 Statistics (220..256, 2 nb) -> Analytics (248..284) -->
+    <path d="M256 220 C368 220, 368 248, 480 248 L480 284 C368 284, 368 256, 256 256 Z" fill="url(#is-g-mono)" />
+
+    <!-- 03 ML (268..304, 2 nb) -> Analytics (284..304) & Agent Hub (334..350) -->
+    <path d="M256 268 C368 268, 368 284, 480 284 L480 304 C368 304, 368 288, 256 288 Z" fill="url(#is-g-mono)" />
+    <path d="M256 288 C368 288, 368 334, 480 334 L480 350 C368 350, 368 304, 256 304 Z" fill="url(#is-g-bridge)" />
+
+    <!-- 04 Optimisation (316..362, 5 nb) -> Analytics (304..322) & Agent Hub (350..378) -->
+    <path d="M256 316 C368 316, 368 304, 480 304 L480 322 C368 322, 368 334, 256 334 Z" fill="url(#is-g-mono)" />
+    <path d="M256 334 C368 334, 368 350, 480 350 L480 378 C368 378, 368 362, 256 362 Z" fill="url(#is-g-bridge)" />
+
+    <!-- 05 Agentic AI (374..438, 46 nb) -> Python & SQLite (176..190) & Agent Hub (378..438) -->
+    <path d="M256 374 C368 374, 368 176, 480 176 L480 190 C368 190, 368 388, 256 388 Z" fill="url(#is-g-acc)" />
+    <path d="M256 388 C368 388, 368 378, 480 378 L480 438 C368 438, 368 438, 256 438 Z" fill="url(#is-g-acc-hi)" />
+
+    <!-- Col 2 -> Col 3 -->
+    <path d="M720 102 C832 102, 832 96, 944 96 L944 148 C832 148, 832 154, 720 154 Z" fill="url(#is-g-mono)" />
+    <path d="M720 154 C832 154, 832 178, 944 178 L944 214 C832 214, 832 190, 720 190 Z" fill="url(#is-g-mono-soft)" />
+
+    <path d="M720 214 C832 214, 832 214, 944 214 L944 248 C832 248, 832 248, 720 248 Z" fill="url(#is-g-mono)" />
+    <path d="M720 248 C832 248, 832 270, 944 270 L944 334 C832 334, 832 322, 720 322 Z" fill="url(#is-g-bridge)" />
+
+    <path d="M720 334 C832 334, 832 334, 944 334 L944 346 C832 346, 832 346, 720 346 Z" fill="url(#is-g-acc)" />
+    <path d="M720 346 C832 346, 832 366, 944 366 L944 436 C832 436, 832 438, 720 438 Z" fill="url(#is-g-acc-hi)" />
+  </g>
+
+  <g fill="none" stroke-linecap="round" filter="url(#is-glow)">
+    <path class="is-fil is-d1" pathLength="100" d="M256 107 C368 107, 368 121, 480 121" stroke="var(--ink)" stroke-width="1.4" stroke-opacity="0.7" />
+    <path class="is-fil is-d2" pathLength="100" d="M256 176 C368 176, 368 158, 480 158" stroke="var(--accent-hi)" stroke-width="1.8" />
+    <path class="is-fil is-d3" pathLength="100" d="M256 413 C368 413, 368 408, 480 408" stroke="var(--accent-hi)" stroke-width="2.1" />
+    <path class="is-fil is-d4" pathLength="100" d="M720 285 C832 285, 832 302, 944 302" stroke="var(--accent-hi)" stroke-width="1.7" />
+    <path class="is-fil is-d2" pathLength="100" d="M720 392 C832 392, 832 401, 944 401" stroke="var(--accent-hi)" stroke-width="2.1" />
+  </g>
+
+  <!-- Column 01: 6 Pillar cards (00 to 05) -->
+  <g class="is-card">
+    <rect x="28" y="88" width="224" height="58" rx="5" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="252" y="88" width="4" height="58" rx="1" fill="var(--g1)" />
+    <text x="40" y="112" font-size="11.5" font-weight="700" fill="var(--ink)">00 DSA Foundations</text>
+    <text x="40" y="130" class="mono" font-size="8.5" fill="var(--muted)">20 nb · Trees · Graphs · DP</text>
+
+    <rect x="28" y="158" width="224" height="50" rx="5" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.65" />
+    <rect x="252" y="158" width="4" height="50" rx="1" fill="var(--accent)" />
+    <text x="40" y="179" font-size="11.5" font-weight="700" fill="var(--ink)">01 Data Engineering</text>
+    <text x="40" y="196" class="mono" font-size="8.5" fill="var(--accent)">7 nb · Python · SQLite · ETL</text>
+
+    <rect x="28" y="220" width="224" height="36" rx="5" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="252" y="220" width="4" height="36" rx="1" fill="var(--g2)" />
+    <text x="40" y="242" font-size="11" font-weight="700" fill="var(--ink-2)">02 Statistics</text>
+    <text x="242" y="242" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">2 nb · A/B</text>
+
+    <rect x="28" y="268" width="224" height="36" rx="5" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="252" y="268" width="4" height="36" rx="1" fill="var(--g3)" />
+    <text x="40" y="290" font-size="11" font-weight="700" fill="var(--ink-2)">03 Machine Learning</text>
+    <text x="242" y="290" class="mono" font-size="8" text-anchor="end" fill="var(--muted)">2 nb · Eval</text>
+
+    <rect x="28" y="316" width="224" height="46" rx="5" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="252" y="316" width="4" height="46" rx="1" fill="var(--g2)" />
+    <text x="40" y="336" font-size="11.5" font-weight="700" fill="var(--ink)">04 Optimisation</text>
+    <text x="40" y="352" class="mono" font-size="8.5" fill="var(--muted)">5 nb · LP · VRP · PuLP · OR-Tools</text>
+
+    <rect x="28" y="374" width="224" height="64" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.35" />
+    <rect x="252" y="374" width="4" height="64" rx="1" fill="var(--accent)" />
+    <text x="40" y="401" font-size="12.5" font-weight="800" fill="var(--accent)">05 Agentic AI</text>
+    <text x="40" y="420" class="mono" font-size="8.5" fill="var(--ink-2)">46 nb · 31 .py · RAG · HITL</text>
+  </g>
+
+  <!-- Column 02: 3 Core Engines -->
+  <g class="is-card">
+    <rect x="480" y="102" width="240" height="88" rx="7" fill="var(--node-bg)" stroke="var(--accent)" stroke-width="1.35" />
+    <g transform="translate(508, 146)"><circle class="is-pulse" r="4" fill="var(--accent)" /><circle r="2.8" fill="var(--accent)" /></g>
+    <text x="606" y="142" font-size="13.5" font-weight="800" text-anchor="middle" fill="var(--ink)">Python &amp; SQLite</text>
+    <text x="600" y="160" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">Core engine · Local DB</text>
+
+    <rect x="480" y="214" width="240" height="108" rx="7" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.2" />
+    <text x="600" y="264" font-size="13.5" font-weight="800" text-anchor="middle" fill="var(--ink)">Analytics &amp; Solvers</text>
+    <text x="600" y="282" class="mono" font-size="8.5" text-anchor="middle" fill="var(--muted)">pandas · sklearn · PuLP · OR-Tools</text>
+
+    <rect x="480" y="334" width="240" height="104" rx="7" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5" />
+    <g transform="translate(508, 386)"><circle class="is-pulse" r="4" fill="var(--accent)" /><circle r="2.8" fill="var(--accent)" /></g>
+    <text x="606" y="382" font-size="13.5" font-weight="800" text-anchor="middle" fill="var(--accent)">Agent &amp; RAG Hub</text>
+    <text x="600" y="400" class="mono" font-size="8.5" text-anchor="middle" fill="var(--ink-2)">LangGraph · RAG · FastAPI · SHAP</text>
+  </g>
+
+  <!-- Column 03: 4 Outcomes -->
+  <g class="is-card">
+    <rect x="944" y="96" width="228" height="52" rx="6" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="944" y="96" width="4" height="52" rx="1" fill="var(--g1)" />
+    <text x="958" y="119" font-size="12" font-weight="700" fill="var(--ink)">1-Click Colab</text>
+    <text x="958" y="135" class="mono" font-size="8.5" fill="var(--muted)">Zero setup</text>
+
+    <rect x="944" y="178" width="228" height="70" rx="6" fill="var(--node-bg)" stroke="var(--rule)" />
+    <rect x="944" y="178" width="4" height="70" rx="1" fill="var(--g2)" />
+    <text x="958" y="210" font-size="12" font-weight="700" fill="var(--ink)">82 Executed .ipynb</text>
+    <text x="958" y="226" class="mono" font-size="8.5" fill="var(--muted)">31 .py · EN / ID guides</text>
+
+    <rect x="944" y="270" width="228" height="76" rx="6" fill="var(--node-bg)" stroke="var(--accent)" stroke-opacity="0.55" />
+    <rect x="944" y="270" width="4" height="76" rx="1" fill="var(--accent)" />
+    <text x="958" y="305" font-size="12" font-weight="700" fill="var(--ink)">Decision Plans</text>
+    <text x="958" y="321" class="mono" font-size="8.5" fill="var(--muted)">LP · VRP · ReactorGuard</text>
+
+    <rect x="944" y="366" width="228" height="70" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.4" />
+    <rect x="944" y="366" width="4" height="70" rx="1" fill="var(--accent)" />
+    <text x="958" y="398" font-size="12.5" font-weight="800" fill="var(--accent)">Agent Memory</text>
+    <text x="958" y="415" class="mono" font-size="8.5" fill="var(--ink-2)">Saved to SQLite</text>
+  </g>
+
+  <!-- Return loop: Agent Memory -> 01 Data Engineering (Python & SQLite) -->
+  <path class="is-ret" d="M1058 438 L1058 460 Q1058 470 1048 470 L20 470 Q10 470 10 460 L10 193 Q10 183 20 183 L26 183" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-opacity="0.72" />
+  <path d="M20 178 L27 183 L20 188" fill="none" stroke="var(--accent)" stroke-width="1.3" />
+  <text x="600" y="484" class="mono" font-size="9" text-anchor="middle" letter-spacing="0.08em" fill="var(--muted)">MEMORY LOOP: AGENT -&gt; PYTHON &amp; SQLITE</text>
+</svg>

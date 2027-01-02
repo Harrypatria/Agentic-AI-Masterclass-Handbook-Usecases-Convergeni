@@ -1,0 +1,518 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="ac-title ac-desc">
+  <title id="ac-title">6-Pillar Architectural Construction</title>
+  <desc id="ac-desc">Strict sequential 4-stage architectural construction from Python and SQLite inputs to RAG/ML evaluation, hinged HITL gate, and deployed agent insight revealed last.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      --pad-top: #181C24; --pad-side: #11141B; --wall-l: #262A34; --wall-r: #1C1F27;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        --pad-top: #F4F4F5; --pad-side: #E4E4E7; --wall-l: #E4E4E7; --wall-r: #D4D4D8;
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    /* Unified 16s strict sequential choreography:
+       0-22% INPUT | 22-48% PROCESS | 48-70% GATE | 70-100% INSIGHT */
+    .ac-prog-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: ac-progress 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .ac-in-b1 { animation: ac-in-drop-1 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-in-b2 { animation: ac-in-drop-2 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-in-b3 { animation: ac-in-drop-3 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-in-spike {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: ac-in-spike 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .ac-ho-1 { transform-box: fill-box; transform-origin: left center; animation: ac-ho-1 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-ho-2 { transform-box: fill-box; transform-origin: left center; animation: ac-ho-2 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-ho-3 { transform-box: fill-box; transform-origin: left center; animation: ac-ho-3 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+    .ac-proc-slab { animation: ac-proc-slab 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-proc-col {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: ac-proc-col 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .ac-proc-deck { animation: ac-proc-deck 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-proc-scan { animation: ac-proc-scan 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-proc-eject { animation: ac-proc-eject 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+    .ac-gate-frame { animation: ac-gate-frame 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-gate-scan { animation: ac-gate-scan 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-gate-dot { animation: ac-gate-dot 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-gate-badge { animation: ac-gate-badge 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-leaf-l {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: ac-swing-l 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .ac-leaf-r {
+      transform-box: fill-box;
+      transform-origin: right center;
+      animation: ac-swing-r 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Home MUST remain strictly opacity: 0 until 69.9% */
+    .ac-lot-ghost { animation: ac-lot-ghost 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-home-plinth { animation: ac-home-plinth 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-home-walls {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: ac-home-walls 16s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .ac-home-openings { animation: ac-home-openings 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-home-roof { animation: ac-home-roof 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .ac-home-sheen { animation: ac-home-sheen 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+    @keyframes ac-progress {
+      0% { transform: scaleX(0.02); }
+      22% { transform: scaleX(0.25); }
+      48% { transform: scaleX(0.5); }
+      70% { transform: scaleX(0.75); }
+      94% { transform: scaleX(1); }
+      100% { transform: scaleX(0.02); }
+    }
+    @keyframes ac-in-drop-1 {
+      0% { opacity: 0; transform: translateY(-20px); }
+      6%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes ac-in-drop-2 {
+      0%, 4% { opacity: 0; transform: translateY(-20px); }
+      12%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes ac-in-drop-3 {
+      0%, 9% { opacity: 0; transform: translateY(-18px); }
+      17%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes ac-in-spike {
+      0%, 11% { opacity: 0; transform: scaleY(0.1); }
+      19%, 94% { opacity: 1; transform: scaleY(1); }
+      99%, 100% { opacity: 0; transform: scaleY(0.1); }
+    }
+
+    @keyframes ac-ho-1 {
+      0%, 18% { opacity: 0; transform: scaleX(0); }
+      23% { opacity: 1; transform: scaleX(1); }
+      29%, 100% { opacity: 0; transform: scaleX(1); }
+    }
+    @keyframes ac-ho-2 {
+      0%, 44% { opacity: 0; transform: scaleX(0); }
+      49% { opacity: 1; transform: scaleX(1); }
+      55%, 100% { opacity: 0; transform: scaleX(1); }
+    }
+    @keyframes ac-ho-3 {
+      0%, 66% { opacity: 0; transform: scaleX(0); }
+      71% { opacity: 1; transform: scaleX(1); }
+      77%, 100% { opacity: 0; transform: scaleX(1); }
+    }
+
+    @keyframes ac-proc-slab {
+      0%, 21% { opacity: 0; transform: translateY(8px); }
+      27%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(8px); }
+    }
+    @keyframes ac-proc-col {
+      0%, 25% { opacity: 0; transform: scaleY(0); }
+      33%, 94% { opacity: 1; transform: scaleY(1); }
+      99%, 100% { opacity: 0; transform: scaleY(0); }
+    }
+    @keyframes ac-proc-deck {
+      0%, 31% { opacity: 0; transform: translateY(-10px); }
+      38%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes ac-proc-scan {
+      0%, 34% { opacity: 0; transform: translateX(-42px); }
+      37% { opacity: 0.9; }
+      44% { opacity: 0.9; transform: translateX(42px); }
+      47%, 100% { opacity: 0; transform: translateX(42px); }
+    }
+    @keyframes ac-proc-eject {
+      0%, 36% { opacity: 0; transform: translateY(0); }
+      40% { opacity: 1; transform: translateY(0); }
+      47%, 92% { opacity: 0.35; transform: translateY(-28px); }
+      99%, 100% { opacity: 0; transform: translateY(0); }
+    }
+
+    @keyframes ac-gate-frame {
+      0%, 47% { opacity: 0; transform: translateY(10px); }
+      53%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(10px); }
+    }
+    @keyframes ac-gate-scan {
+      0%, 52% { opacity: 0; transform: translateX(-36px); }
+      55% { opacity: 0.95; }
+      60% { opacity: 0.95; transform: translateX(36px); }
+      62%, 100% { opacity: 0; transform: translateX(36px); }
+    }
+    @keyframes ac-gate-dot {
+      0%, 59% { opacity: 0.25; }
+      62%, 94% { opacity: 1; }
+      99%, 100% { opacity: 0.25; }
+    }
+    @keyframes ac-gate-badge {
+      0%, 59% { opacity: 0; transform: translateY(4px); }
+      63%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    @keyframes ac-swing-l {
+      0%, 62% { transform: scaleX(1) skewY(0deg); }
+      69%, 93% { transform: scaleX(0.32) skewY(-22deg); }
+      99%, 100% { transform: scaleX(1) skewY(0deg); }
+    }
+    @keyframes ac-swing-r {
+      0%, 62% { transform: scaleX(1) skewY(0deg); }
+      69%, 93% { transform: scaleX(0.32) skewY(22deg); }
+      99%, 100% { transform: scaleX(1) skewY(0deg); }
+    }
+
+    @keyframes ac-lot-ghost {
+      0%, 69.5% { opacity: 0.72; }
+      72%, 94% { opacity: 0; }
+      99%, 100% { opacity: 0.72; }
+    }
+    @keyframes ac-home-plinth {
+      0%, 69.9% { opacity: 0; transform: translateY(8px); }
+      74%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(8px); }
+    }
+    @keyframes ac-home-walls {
+      0%, 73.5% { opacity: 0; transform: scaleY(0.05); }
+      79%, 94% { opacity: 1; transform: scaleY(1); }
+      99%, 100% { opacity: 0; transform: scaleY(0.05); }
+    }
+    @keyframes ac-home-openings {
+      0%, 78.5% { opacity: 0; }
+      83%, 94% { opacity: 1; }
+      99%, 100% { opacity: 0; }
+    }
+    @keyframes ac-home-roof {
+      0%, 82.5% { opacity: 0; transform: translateY(-20px); }
+      88%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-20px); }
+    }
+    @keyframes ac-home-sheen {
+      0%, 87.5% { opacity: 0; transform: translateX(-80px); }
+      90% { opacity: 0.55; }
+      94% { opacity: 0; transform: translateX(90px); }
+      100% { opacity: 0; transform: translateX(90px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ac-prog-bar, .ac-in-b1, .ac-in-b2, .ac-in-b3, .ac-in-spike,
+      .ac-proc-slab, .ac-proc-col, .ac-proc-deck, .ac-proc-eject,
+      .ac-gate-frame, .ac-gate-dot, .ac-gate-badge,
+      .ac-home-plinth, .ac-home-walls, .ac-home-openings, .ac-home-roof {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .ac-proc-scan, .ac-gate-scan, .ac-home-sheen, .ac-ho-1, .ac-ho-2, .ac-ho-3, .ac-lot-ghost {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+      .ac-leaf-l {
+        animation: none !important;
+        transform: scaleX(0.32) skewY(-22deg) !important;
+      }
+      .ac-leaf-r {
+        animation: none !important;
+        transform: scaleX(0.32) skewY(22deg) !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="ac-roof-clip">
+      <polygon points="1032,102 1106,136 1032,172 958,136" />
+    </clipPath>
+    <linearGradient id="ac-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ac-scan-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--accent-hi)" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="var(--accent-hi)" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Minimalist editorial header -->
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">DATA TO INSIGHTS</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">PILLARS 00 TO 05 · PYTHON &amp; SQLITE</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Subtle dashed directional handoff guides + rectangular accent pulses (rx=1, never pill) -->
+  <g stroke="var(--rule)" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="286" y1="224" x2="328" y2="224" />
+    <line x1="578" y1="224" x2="620" y2="224" />
+    <line x1="870" y1="224" x2="912" y2="224" />
+  </g>
+  <g transform="translate(286, 222)">
+    <rect class="ac-ho-1" x="0" y="0" width="42" height="4" rx="1" fill="var(--accent)" />
+  </g>
+  <g transform="translate(578, 222)">
+    <rect class="ac-ho-2" x="0" y="0" width="42" height="4" rx="1" fill="var(--accent)" />
+  </g>
+  <g transform="translate(870, 222)">
+    <rect class="ac-ho-3" x="0" y="0" width="42" height="4" rx="1" fill="var(--accent)" />
+  </g>
+
+  <!-- STAGE 1: INPUT (0-22%) - Raw modular materials arrive on empty site pad -->
+  <g>
+    <ellipse cx="164" cy="272" rx="96" ry="18" fill="#000000" fill-opacity="0.16" />
+    <polygon points="164,174 260,218 164,262 68,218" fill="var(--pad-top)" stroke="var(--rule)" stroke-width="1.2" />
+    <polygon points="68,218 164,262 164,274 68,230" fill="var(--pad-side)" stroke="var(--rule)" stroke-width="1" />
+    <polygon points="164,262 260,218 260,230 164,274" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+    <!-- Isometric site grid lines -->
+    <g stroke="var(--track)" stroke-width="1">
+      <line x1="116" y1="196" x2="212" y2="240" />
+      <line x1="140" y1="185" x2="236" y2="229" />
+      <line x1="116" y1="240" x2="212" y2="196" />
+      <line x1="140" y1="251" x2="236" y2="207" />
+    </g>
+
+    <!-- Modular data blocks arriving -->
+    <g class="ac-in-b1">
+      <polygon points="122,190 144,200 122,210 100,200" fill="var(--accent-hi)" />
+      <polygon points="100,200 122,210 122,226 100,216" fill="var(--accent)" />
+      <polygon points="122,210 144,200 144,216 122,226" fill="var(--g2)" />
+    </g>
+    <g class="ac-in-b2">
+      <polygon points="160,174 182,184 160,194 138,184" fill="var(--ink)" />
+      <polygon points="138,184 160,194 160,212 138,202" fill="var(--g1)" />
+      <polygon points="160,194 182,184 182,202 160,212" fill="var(--g3)" />
+      <!-- Dashed missing-context wireframe block -->
+      <polygon points="164,214 188,225 164,236 140,225" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="3 2" />
+      <polygon points="140,225 164,236 164,248 140,237" fill="none" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 2" />
+    </g>
+    <g class="ac-in-b3">
+      <polygon points="204,206 226,216 204,226 182,216" fill="var(--g1)" />
+      <polygon points="182,216 204,226 204,238 182,228" fill="var(--g2)" />
+      <polygon points="204,226 226,216 226,228 204,238" fill="var(--g4)" />
+    </g>
+    <!-- Tall unvalidated trigger spike -->
+    <g transform="translate(198, 128)">
+      <g class="ac-in-spike">
+        <polygon points="0,0 16,7 0,14 -16,7" fill="var(--accent-hi)" />
+        <polygon points="-16,7 0,14 0,72 -16,65" fill="var(--accent)" />
+        <polygon points="0,14 16,7 16,65 0,72" fill="var(--g3)" />
+      </g>
+    </g>
+
+    <text x="164" y="316" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.08em" fill="var(--ink)">01 · INPUT</text>
+    <text x="164" y="333" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">DSA · Python · SQLite</text>
+  </g>
+
+  <!-- STAGE 2: PROCESS (22-48%) - Foundation slab, steel frame, RAG scan, anomaly eject -->
+  <g>
+    <ellipse cx="454" cy="272" rx="96" ry="18" fill="#000000" fill-opacity="0.16" />
+    <polygon points="454,174 550,218 454,262 358,218" fill="var(--pad-top)" stroke="var(--rule)" stroke-width="1.2" />
+    <polygon points="358,218 454,262 454,274 358,230" fill="var(--pad-side)" stroke="var(--rule)" stroke-width="1" />
+    <polygon points="454,262 550,218 550,230 454,274" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+
+    <!-- Foundation slab & 6 footing piers -->
+    <g class="ac-proc-slab">
+      <polygon points="454,186 522,217 454,248 386,217" fill="var(--g4)" fill-opacity="0.4" stroke="var(--g2)" stroke-width="1.1" />
+      <circle cx="404" cy="217" r="3" fill="var(--g1)" />
+      <circle cx="454" cy="194" r="3" fill="var(--g1)" />
+      <circle cx="504" cy="217" r="3" fill="var(--g1)" />
+      <circle cx="454" cy="240" r="3" fill="var(--g1)" />
+      <circle cx="429" cy="206" r="2.5" fill="var(--g2)" />
+      <circle cx="479" cy="228" r="2.5" fill="var(--g2)" />
+    </g>
+
+    <!-- 6 rising steel columns (scaleY from center bottom) -->
+    <g stroke="var(--g1)" stroke-width="3.2" stroke-linecap="square">
+      <g transform="translate(404, 162)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" /></g>
+      <g transform="translate(454, 139)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" /></g>
+      <g transform="translate(504, 162)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" /></g>
+      <g transform="translate(454, 185)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" stroke="var(--accent)" /></g>
+      <g transform="translate(429, 151)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" /></g>
+      <g transform="translate(479, 173)"><line class="ac-proc-col" x1="0" y1="0" x2="0" y2="55" /></g>
+    </g>
+
+    <!-- Girders & translucent RAG datum floor slab -->
+    <g class="ac-proc-deck">
+      <polygon points="454,139 504,162 454,185 404,162" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.3" />
+      <line x1="404" y1="162" x2="454" y2="185" stroke="var(--g1)" stroke-width="2" />
+      <line x1="454" y1="185" x2="504" y2="162" stroke="var(--g1)" stroke-width="2" />
+    </g>
+
+    <!-- Vertical RAG evaluation scan caliper plane -->
+    <g transform="translate(454, 128)">
+      <g class="ac-proc-scan">
+        <rect x="-2" y="0" width="4" height="118" fill="url(#ac-scan-grad)" />
+        <line x1="0" y1="0" x2="0" y2="118" stroke="var(--accent-hi)" stroke-width="1.4" />
+      </g>
+    </g>
+
+    <!-- Ejected hallucination / noisy chunk lifting out and away -->
+    <g transform="translate(492, 128)">
+      <g class="ac-proc-eject">
+        <rect x="-10" y="-8" width="20" height="16" rx="2" fill="none" stroke="var(--accent-hi)" stroke-width="1.2" stroke-dasharray="3 2" />
+        <line x1="-6" y1="-4" x2="6" y2="4" stroke="var(--accent-hi)" stroke-width="1.2" />
+      </g>
+    </g>
+
+    <text x="454" y="316" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.08em" fill="var(--ink)">02 · PROCESS</text>
+    <text x="454" y="333" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">Stats · ML · RAG Eval</text>
+  </g>
+
+  <!-- STAGE 3: GATE (48-70%) - Physical modern security entrance gate + double hinged leaves -->
+  <g>
+    <ellipse cx="744" cy="272" rx="96" ry="18" fill="#000000" fill-opacity="0.16" />
+    <polygon points="744,174 840,218 744,262 648,218" fill="var(--pad-top)" stroke="var(--rule)" stroke-width="1.2" />
+    <polygon points="648,218 744,262 744,274 648,230" fill="var(--pad-side)" stroke="var(--rule)" stroke-width="1" />
+    <polygon points="744,262 840,218 840,230 744,274" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+
+    <!-- Stone driveway apron -->
+    <polygon points="712,218 776,218 796,244 692,244" fill="var(--g4)" fill-opacity="0.35" stroke="var(--rule)" stroke-width="0.9" />
+
+    <g class="ac-gate-frame">
+      <!-- Flanking boundary wall wings -->
+      <rect x="658" y="186" width="38" height="32" rx="1" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+      <rect x="792" y="186" width="38" height="32" rx="1" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+
+      <!-- Two extruded stone gate pillars + cap lamps -->
+      <rect x="694" y="142" width="16" height="76" rx="1" fill="var(--g3)" stroke="var(--g1)" stroke-width="1" />
+      <rect x="692" y="138" width="20" height="5" rx="1" fill="var(--g1)" />
+      <rect x="697" y="134" width="10" height="4" rx="1" fill="var(--accent-hi)" />
+
+      <rect x="778" y="142" width="16" height="76" rx="1" fill="var(--g3)" stroke="var(--g1)" stroke-width="1" />
+      <rect x="776" y="138" width="20" height="5" rx="1" fill="var(--g1)" />
+      <rect x="781" y="134" width="10" height="4" rx="1" fill="var(--accent-hi)" />
+
+      <!-- Double-leaf hinged metal-and-glass gate (anchored to inner pillar edges) -->
+      <g transform="translate(710, 156)">
+        <g class="ac-leaf-l">
+          <rect x="0" y="0" width="33" height="60" rx="1" fill="var(--accent-soft)" stroke="var(--g1)" stroke-width="1.3" />
+          <line x1="8" y1="0" x2="8" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="16.5" y1="0" x2="16.5" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="25" y1="0" x2="25" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="0" y1="30" x2="33" y2="30" stroke="var(--accent)" stroke-width="1.6" />
+        </g>
+      </g>
+      <g transform="translate(745, 156)">
+        <g class="ac-leaf-r">
+          <rect x="0" y="0" width="33" height="60" rx="1" fill="var(--accent-soft)" stroke="var(--g1)" stroke-width="1.3" />
+          <line x1="8" y1="0" x2="8" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="16.5" y1="0" x2="16.5" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="25" y1="0" x2="25" y2="60" stroke="var(--g2)" stroke-width="1" />
+          <line x1="0" y1="30" x2="33" y2="30" stroke="var(--accent)" stroke-width="1.6" />
+        </g>
+      </g>
+
+      <!-- Pillar-mounted digital security lock housing -->
+      <rect x="781" y="176" width="10" height="16" rx="1" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="0.9" />
+      <circle class="ac-gate-dot" cx="786" cy="184" r="2.6" fill="var(--accent)" />
+    </g>
+
+    <!-- Gate scanning beam -->
+    <g transform="translate(744, 150)">
+      <g class="ac-gate-scan">
+        <rect x="-2" y="0" width="4" height="72" fill="url(#ac-scan-grad)" />
+        <line x1="0" y1="0" x2="0" y2="72" stroke="var(--accent-hi)" stroke-width="1.4" />
+      </g>
+    </g>
+
+    <!-- Verification callout -->
+    <g class="ac-gate-badge">
+      <rect x="706" y="106" width="76" height="18" rx="3" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1" />
+      <text x="744" y="118" class="mono" font-size="8" font-weight="700" text-anchor="middle" fill="var(--accent)">HITL · OPEN</text>
+    </g>
+
+    <text x="744" y="316" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.08em" fill="var(--ink)">03 · GATE</text>
+    <text x="744" y="333" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">LP · VRP · HITL Gate</text>
+  </g>
+
+  <!-- STAGE 4: INSIGHT (70-100%) - Empty dashed lot until gate opens, then home builds roof LAST -->
+  <g>
+    <ellipse cx="1032" cy="272" rx="96" ry="18" fill="#000000" fill-opacity="0.16" />
+    <polygon points="1032,174 1128,218 1032,262 936,218" fill="var(--pad-top)" stroke="var(--rule)" stroke-width="1.2" />
+    <polygon points="936,218 1032,262 1032,274 936,230" fill="var(--pad-side)" stroke="var(--rule)" stroke-width="1" />
+    <polygon points="1032,262 1128,218 1128,230 1032,274" fill="var(--wall-r)" stroke="var(--rule)" stroke-width="1" />
+
+    <!-- Dashed empty lot footprint visible BEFORE 70% -->
+    <polygon class="ac-lot-ghost" points="1032,188 1096,217 1032,246 968,217" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="5 4" />
+
+    <!-- 1. Plinth & driveway (70-74%) -->
+    <g class="ac-home-plinth">
+      <polygon points="1032,186 1102,217 1032,249 962,217" fill="var(--g4)" fill-opacity="0.55" stroke="var(--g2)" stroke-width="1" />
+      <polygon points="984,227 1018,243 1004,250 970,234" fill="var(--g3)" fill-opacity="0.4" />
+    </g>
+
+    <!-- 2. Walls & gable (74-79%) -->
+    <g transform="translate(1032, 240)">
+      <g class="ac-home-walls">
+        <polygon points="-58,-26 0,0 0,-64 -58,-90" fill="var(--wall-l)" stroke="var(--g2)" stroke-width="1" />
+        <polygon points="0,0 58,-26 58,-90 0,-64" fill="var(--wall-r)" stroke="var(--g2)" stroke-width="1" />
+        <!-- Gable peak -->
+        <polygon points="-58,-90 0,-64 -29,-112" fill="var(--wall-l)" stroke="var(--g2)" stroke-width="1" />
+      </g>
+    </g>
+
+    <!-- 3. Garage, door, canopy & glazed windows (79-83%) -->
+    <g class="ac-home-openings">
+      <polygon points="982,190 1006,201 1006,225 982,214" fill="var(--g4)" stroke="var(--g1)" stroke-width="0.9" />
+      <polygon points="1014,205 1024,209 1024,233 1014,229" fill="var(--accent)" stroke="var(--ink)" stroke-width="0.8" />
+      <polygon points="1044,188 1068,177 1068,197 1044,208" fill="var(--accent-soft)" stroke="var(--accent-hi)" stroke-width="1.1" />
+      <polygon points="1074,174 1086,168 1086,188 1074,194" fill="var(--accent-soft)" stroke="var(--accent-hi)" stroke-width="1.1" />
+      <polygon points="982,162 1006,173 1006,185 982,174" fill="var(--accent-soft)" stroke="var(--accent-hi)" stroke-width="1" />
+      <!-- Minimalist isometric side tree -->
+      <line x1="1104" y1="210" x2="1104" y2="226" stroke="var(--g3)" stroke-width="2" />
+      <circle cx="1104" cy="202" r="9" fill="var(--g3)" fill-opacity="0.55" stroke="var(--g1)" stroke-width="1" />
+    </g>
+
+    <!-- 4. Standing-seam Royal Blue pitched roof + solar array assembled LAST (83-88%) -->
+    <g class="ac-home-roof">
+      <polygon points="1032,102 1106,136 1032,172 958,136" fill="var(--accent)" stroke="var(--accent-hi)" stroke-width="1.2" />
+      <line x1="995" y1="119" x2="1069" y2="154" stroke="var(--accent-hi)" stroke-width="0.9" stroke-opacity="0.6" />
+      <line x1="1014" y1="110" x2="1088" y2="145" stroke="var(--accent-hi)" stroke-width="0.9" stroke-opacity="0.6" />
+      <!-- Solar panel array -->
+      <polygon points="1038,118 1074,135 1054,146 1018,129" fill="var(--node-bg)" stroke="var(--accent-hi)" stroke-width="1.1" />
+      <line x1="1028" y1="124" x2="1064" y2="141" stroke="var(--accent)" stroke-width="0.9" />
+    </g>
+
+    <!-- 5. Clipped anodized roof light sheen -->
+    <g clip-path="url(#ac-roof-clip)">
+      <g transform="translate(1032, 92)">
+        <rect class="ac-home-sheen" x="-26" y="0" width="52" height="92" fill="url(#ac-sheen-grad)" />
+      </g>
+    </g>
+
+    <text x="1032" y="316" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.08em" fill="var(--accent)">04 · INSIGHT</text>
+    <text x="1032" y="333" class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">Agents · FastAPI · Live</text>
+  </g>
+
+  <!-- Unified 2.2px timeline progress bar -->
+  <rect x="26" y="366" width="1148" height="2.2" rx="1" fill="var(--track)" />
+  <g transform="translate(26, 366)">
+    <rect class="ac-prog-bar" x="0" y="0" width="1148" height="2.2" rx="1" fill="var(--accent)" />
+  </g>
+  <text x="26" y="384" class="mono" font-size="8.5" fill="var(--muted)">0% RAW</text>
+  <text x="314" y="384" class="mono" font-size="8.5" fill="var(--muted)">22% PROCESS</text>
+  <text x="614" y="384" class="mono" font-size="8.5" fill="var(--muted)">48% HITL GATE</text>
+  <text x="892" y="384" class="mono" font-size="8.5" fill="var(--accent)">70% HOME BUILDS</text>
+  <text x="1174" y="384" class="mono" font-size="8.5" text-anchor="end" fill="var(--muted)">16s LOOP</text>
+</svg>

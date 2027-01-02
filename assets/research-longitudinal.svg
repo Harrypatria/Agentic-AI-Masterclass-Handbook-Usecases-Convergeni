@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-labelledby="rl-title rl-desc">
+  <title id="rl-title">Readiness Phase Matrix</title>
+  <desc id="rl-desc">3-phase by 6-pillar readiness matrix spanning DSA Foundations to Agentic AI using dynamic accent opacity.</desc>
+  <style>
+    :root {
+      --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+      --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+      --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+      --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+      --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+        --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+        --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+        --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+        --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+      }
+    }
+    text { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .rl-cell {
+      animation: rl-fade 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .rl-d2 { animation-delay: 0.2s; }
+    .rl-d3 { animation-delay: 0.4s; }
+    @keyframes rl-fade {
+      0% { opacity: 0.3; }
+      20%, 80% { opacity: 1; }
+      94%, 100% { opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rl-cell { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <text x="26" y="38" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">READINESS PHASE MATRIX</text>
+  <text x="1174" y="38" class="mono" font-size="10" text-anchor="end" letter-spacing="0.06em" fill="var(--muted)">3 PHASES · 6 PILLARS (00 TO 05)</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- Column headers -->
+  <g class="mono" font-size="9" text-anchor="middle" fill="var(--muted)">
+    <text x="280" y="76">00 DSA</text>
+    <text x="440" y="76">01 SQLITE</text>
+    <text x="600" y="76">02 STATS</text>
+    <text x="760" y="76">03 ML</text>
+    <text x="920" y="76">04 OPT</text>
+    <text x="1080" y="76" fill="var(--accent)" font-weight="700">05 AI</text>
+  </g>
+
+  <!-- Row 1: Foundations -->
+  <text x="26" y="118" font-size="12" font-weight="700" fill="var(--ink-2)">Phase 1 · Core Base</text>
+  <text x="26" y="133" class="mono" font-size="8.5" fill="var(--muted)">00 DSA + 01 SQLite</text>
+  <g class="rl-cell">
+    <rect x="208" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.78" />
+    <rect x="368" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.56" />
+    <rect x="528" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.22" />
+    <rect x="688" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.14" />
+    <rect x="848" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.12" />
+    <rect x="1008" y="92" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.16" />
+  </g>
+
+  <!-- Row 2: Modeling & Solvers -->
+  <text x="26" y="176" font-size="12" font-weight="700" fill="var(--ink-2)">Phase 2 · Analysis &amp; LP</text>
+  <text x="26" y="191" class="mono" font-size="8.5" fill="var(--muted)">02 Stats + 03 ML + 04 Opt</text>
+  <g class="rl-cell rl-d2">
+    <rect x="208" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.88" />
+    <rect x="368" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.74" />
+    <rect x="528" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.82" />
+    <rect x="688" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.68" />
+    <rect x="848" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.34" />
+    <rect x="1008" y="150" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.46" />
+  </g>
+
+  <!-- Row 3: Agentic Production -->
+  <text x="26" y="234" font-size="12" font-weight="700" fill="var(--accent)">Phase 3 · Agentic AI</text>
+  <text x="26" y="249" class="mono" font-size="8.5" fill="var(--muted)">05 Agents + Use Cases</text>
+  <g class="rl-cell rl-d3">
+    <rect x="208" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.92" />
+    <rect x="368" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.92" />
+    <rect x="528" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.92" />
+    <rect x="688" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.95" />
+    <rect x="848" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="0.95" />
+    <rect x="1008" y="208" width="144" height="44" rx="4" fill="var(--accent)" fill-opacity="1" />
+  </g>
+</svg>
